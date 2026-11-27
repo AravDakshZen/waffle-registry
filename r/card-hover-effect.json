@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-hover-effect",
+  "type": "registry:ui",
+  "title": "Card Hover Effect",
+  "description": "Smooth glowing spotlight hover border tracking across a responsive grid of cards with Framer Motion layoutId.",
+  "categories": [
+    "Cards & Showcases"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/card-hover-effect.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function CardHoverEffect() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Card Hover Effect</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

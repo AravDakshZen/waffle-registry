@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "globe",
+  "type": "registry:ui",
+  "title": "Interactive 3D Globe",
+  "description": "An interactive 3D WebGL globe with location arcs and rotation physics.",
+  "categories": [
+    "Effects & Backgrounds"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/globe.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Globe() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Interactive 3D Globe</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

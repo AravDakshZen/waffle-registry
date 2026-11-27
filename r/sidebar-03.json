@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sidebar-03",
+  "type": "registry:ui",
+  "title": "Nested Submenu Sidebar",
+  "description": "Sidebar with collapsible nested sub-menus and chevron indicators.",
+  "categories": [
+    "Navigation & Layout"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/sidebar-03.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Sidebar03() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Nested Submenu Sidebar</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

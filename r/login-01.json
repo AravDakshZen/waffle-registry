@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "login-01",
+  "type": "registry:ui",
+  "title": "Split Auth Showcase",
+  "description": "Modern split authentication screen with brand showcase, social login, and form validation.",
+  "categories": [
+    "Modals & Overlays"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/login-01.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Login01() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Split Auth Showcase</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

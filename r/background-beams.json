@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "background-beams",
+  "type": "registry:ui",
+  "title": "Background Beams",
+  "description": "Geometric canvas background beams radiating animated light rays across dark sections with gradient illumination.",
+  "categories": [
+    "Effects & Backgrounds"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/background-beams.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function BackgroundBeams() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Background Beams</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

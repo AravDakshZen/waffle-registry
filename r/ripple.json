@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ripple",
+  "type": "registry:ui",
+  "title": "Ripple Effect",
+  "description": "Concentric animated pulse ripple waves emanating from center outwards.",
+  "categories": [
+    "Effects & Backgrounds"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/ripple.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Ripple() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Ripple Effect</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

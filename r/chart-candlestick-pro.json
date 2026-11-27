@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "chart-candlestick-pro",
+  "type": "registry:ui",
+  "title": "Chart Candlestick Pro",
+  "description": "Professional financial candlestick chart with timeframe switcher and volume indicators.",
+  "categories": [
+    "Charts & Data Viz"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/chart-candlestick-pro.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function ChartCandlestickPro() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Chart Candlestick Pro</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

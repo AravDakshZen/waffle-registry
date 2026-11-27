@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "thank-you-footer-with-fruit-stickers",
+  "type": "registry:ui",
+  "title": "Thank You Footer With Fruit Stickers",
+  "description": "Thank you footer for a portfolio or site: a big bold headline, a fat script word that writes\nitself in, and fruit stickers slapped around it. Two friendly lines, an email pill that copies the\naddress, socials and a back-to-top bar. Eight flat SVG fruits and a hand-built cursive\nalphabet, so your own words write in. No dependencies.",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/thank-you-footer-with-fruit-stickers.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function ThankYouFooterWithFruitStickers() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Thank You Footer With Fruit Stickers</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

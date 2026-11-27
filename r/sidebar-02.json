@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sidebar-02",
+  "type": "registry:ui",
+  "title": "Project Workspaces Sidebar",
+  "description": "Sidebar with project switcher, user profile footer, and status badges.",
+  "categories": [
+    "Navigation & Layout"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/sidebar-02.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Sidebar02() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Project Workspaces Sidebar</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

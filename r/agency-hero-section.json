@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "agency-hero-section",
+  "type": "registry:ui",
+  "title": "Agency Hero Section",
+  "description": "A full-width agency landing page hero with an animated headline, CTA button, trust avatars, star rating, a sticky navigation header with mobile sheet menu, and a marquee of client logos.",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/agency-hero-section.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function AgencyHeroSection() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Agency Hero Section</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

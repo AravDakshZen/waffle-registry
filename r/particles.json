@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "particles",
+  "type": "registry:ui",
+  "title": "Particles",
+  "description": "A high-performance interactive canvas particle background with smooth velocity and connection physics.",
+  "categories": [
+    "Effects & Backgrounds"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/particles.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Particles() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Particles</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

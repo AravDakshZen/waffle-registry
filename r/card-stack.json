@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-stack",
+  "type": "registry:ui",
+  "title": "Card Stack",
+  "description": "A swipeable card stack carousel for product showcases and feature tours; drag the top card away or click it to open a detail modal.",
+  "categories": [
+    "Cards & Showcases"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/card-stack.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function CardStack() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Card Stack</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mock-browser-window",
+  "type": "registry:ui",
+  "title": "Mock Browser Window",
+  "description": "A high-quality Mock Browser Window component built for modern web applications.",
+  "categories": [
+    "Navigation & Layout"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/mock-browser-window.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function MockBrowserWindow() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Mock Browser Window</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

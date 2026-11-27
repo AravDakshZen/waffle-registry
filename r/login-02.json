@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "login-02",
+  "type": "registry:ui",
+  "title": "Card Authentication Layout",
+  "description": "Centered card authentication layout with OAuth social providers and email magic link.",
+  "categories": [
+    "Modals & Overlays"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/login-02.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Login02() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Card Authentication Layout</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

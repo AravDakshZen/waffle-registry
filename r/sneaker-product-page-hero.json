@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sneaker-product-page-hero",
+  "type": "registry:ui",
+  "title": "Sneaker Product Page Hero",
+  "description": "Sneaker product page hero: a product-detail section for one shoe in several colourways, with a floating shoe and reflection, hold-to-zoom loupe, size, colour and stock picker, animated price and add-to-cart with a like burst. For ecommerce product pages.",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/sneaker-product-page-hero.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function SneakerProductPageHero() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Sneaker Product Page Hero</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

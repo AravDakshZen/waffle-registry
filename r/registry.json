@@ -1,0 +1,7167 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "waffle",
+  "homepage": "https://waffleui.tech",
+  "items": [
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "An accordion for feature and FAQ sections on product pages, each row opening to a body, a checklist and a screenshot.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/macbook-frame.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/accordion.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "account-dropdown",
+      "type": "registry:ui",
+      "title": "Account Dropdown",
+      "description": "A crypto wallet account switcher that lists each address with its balance and share of the total, for multi wallet web3 apps.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/account-dropdown.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "agent-run-timeline",
+      "type": "registry:ui",
+      "title": "Agent Run Timeline",
+      "description": "An AI agent run timeline that shows each step with its tool call, duration and status, with the input and output one click away.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/agent-run-timeline.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert-stack",
+      "type": "registry:ui",
+      "title": "Alert Stack",
+      "description": "A stacked notification panel for price alerts, margin warnings and order fills that fans open on hover and settles as you dismiss.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/alert-stack.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "allocation-treemap",
+      "type": "registry:ui",
+      "title": "Allocation Treemap",
+      "description": "A portfolio allocation treemap with holdings sized by weight, reading the share and value of each position on hover.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/allocation-treemap.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "amount-slider",
+      "type": "registry:ui",
+      "title": "Amount Slider",
+      "description": "An amount slider for choosing a share of a balance with 25, 50, 75 and 100 percent presets, for trade, withdraw and stake forms.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/inline-slider.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/amount-slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "amount",
+      "type": "registry:ui",
+      "title": "Currency Amount",
+      "description": "Currency and crypto amount formatters that keep symbols, decimals, abbreviations and signed colours consistent across a fintech screen.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/amount.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "analyst-radar",
+      "type": "registry:ui",
+      "title": "Analyst Radar",
+      "description": "A factor score radar chart for equity research, comparing a company with its sector on value, growth, profit, momentum and quality.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/analyst-radar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "approval-quorum",
+      "type": "registry:ui",
+      "title": "Approval Quorum",
+      "description": "A multisig approval widget for treasury and payment releases, where risk, treasury and compliance sign off until the quorum is met.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/approval-quorum.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "assets-balance-card",
+      "type": "registry:ui",
+      "title": "Assets Balance Card",
+      "description": "A portfolio balance card with rolling odometer digits and an intraday chart you can drag taller, for crypto wallets and banking apps.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/assets-balance-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "automation-builder",
+      "type": "registry:ui",
+      "title": "Automation Builder",
+      "description": "A trading automation builder that writes a strategy as sentences, from news sentiment to orders, with editable values and a test run.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/automation-builder.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar-stack",
+      "type": "registry:ui",
+      "title": "Avatar Stack",
+      "description": "An overlapping avatar stack for teams, signers or token holders that lifts and names one on hover and lists the overflow.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/avatar-stack.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "balance-chart",
+      "type": "registry:ui",
+      "title": "Balance Chart",
+      "description": "A wallet balance chart for crypto and banking apps: an area line coloured by trend, with high and low marks and timeframes from 1H to All.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/balance-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "balance-header",
+      "type": "registry:ui",
+      "title": "Balance Header",
+      "description": "A wallet and bank balance header with the total, the 24h move and a privacy toggle that masks every figure, for crypto and fintech apps.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/balance-header.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bento-gallery",
+      "type": "registry:ui",
+      "title": "Bento Gallery",
+      "description": "A draggable bento grid gallery for product shots and dashboard screenshots that opens into a shared lightbox.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/macos-dock.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/bento-gallery.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "browser-window",
+      "type": "registry:ui",
+      "title": "Browser Window",
+      "description": "A browser window mockup for showing a dashboard or web app on a landing page, in Chrome or Safari frames, with a phone layout under 480px.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/browser-window.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "candlestick",
+      "type": "registry:ui",
+      "title": "Candlestick Chart",
+      "description": "A candlestick chart with a volume histogram, a magnet crosshair and a live OHLC legend, for stock and crypto trading terminals.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/candlestick.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card-grid",
+      "type": "registry:ui",
+      "title": "Card Grid",
+      "description": "A responsive card grid for products, strategies or case studies, with hover actions on each card and a shared detail modal.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/bento-gallery.json",
+        "https://waffle.io/r/project-card.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/card-grid.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card-list",
+      "type": "registry:ui",
+      "title": "Card List",
+      "description": "A vertical card list for reports, products or case studies, each card with media and copy, opening into a shared detail modal.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/bento-gallery.json",
+        "https://waffle.io/r/project-card.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/card-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card-stack",
+      "type": "registry:ui",
+      "title": "Card Stack",
+      "description": "A swipeable card stack carousel for product showcases and feature tours; drag the top card away or click it to open a detail modal.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/card-stack.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "comb-rows",
+      "type": "registry:ui",
+      "title": "Comb Rows",
+      "description": "A peer comparison chart that draws each company as a ruler of ticks, for valuation metrics like P/E across a sector.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/comb-rows.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cross-chain-swap",
+      "type": "registry:ui",
+      "title": "Cross Chain Swap",
+      "description": "A cross chain bridge and swap widget for moving tokens between networks like Ethereum, Solana and Arbitrum, reversible in one click.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/cross-chain-swap.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "crypto-fiat",
+      "type": "registry:ui",
+      "title": "Crypto/Fiat",
+      "description": "A crypto amount input that switches between fiat and token units at the current rate, for wallets, exchanges and payment flows.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/crypto-fiat.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cutout-card",
+      "type": "registry:ui",
+      "title": "Cutout Card",
+      "description": "Media card with a scooped-out content tray (concave corners), hover-reveal action button, and gradient overlay.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/cutout-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "date-range-picker",
+      "type": "registry:ui",
+      "title": "Date Range Picker",
+      "description": "A date range picker with two month calendars and presets like last 7, 30 and 90 days, for analytics, reporting and trade history filters.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/date-range-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "depth-chart",
+      "type": "registry:ui",
+      "title": "Depth Chart",
+      "description": "A market depth chart for crypto exchanges showing bid and ask liquidity around the mid price, with a readout of size on each side.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/depth-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog-stack",
+      "type": "registry:ui",
+      "title": "Dialog Stack",
+      "description": "Stacked dialogs for multi step confirmations like plan changes, approvals and sign off, where each step layers on top and Escape steps back.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/dialog-stack.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "donut-chart",
+      "type": "registry:ui",
+      "title": "Donut Chart",
+      "description": "A crypto portfolio donut chart that shows allocation as a ring with the total in the centre, the ring and its legend highlighting together.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/donut-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dotted-area-chart",
+      "type": "registry:ui",
+      "title": "Dotted Area Chart",
+      "description": "A crypto price area chart on a dotted field; scrub it to light the stretch you have passed and read the price and move at any point.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/dotted-area-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "empty-state",
+      "type": "registry:ui",
+      "title": "Empty State",
+      "description": "An empty state for trading and fintech dashboards: a quiet dotted field with one line of copy and one call to action.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/empty-state.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "equity-drawdown",
+      "type": "registry:ui",
+      "title": "Equity & Drawdown",
+      "description": "An equity curve with a synced drawdown chart for backtests and trading performance, one crosshair reading return, drawdown and days below peak.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/equity-drawdown.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "event-feed",
+      "type": "registry:ui",
+      "title": "Market Event Feed",
+      "description": "A market events feed grouped by day, each headline with its ticker, price and move, for stock research and trading dashboards.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/event-feed.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "execution-controls",
+      "type": "registry:ui",
+      "title": "Execution Controls",
+      "description": "A hold to confirm order button for trading apps that shows the order as working, filled or rejected, with a timed undo.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/execution-controls.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "file-tree",
+      "type": "registry:ui",
+      "title": "File Tree",
+      "description": "A file tree for code bundles, data exports and research folders, with folding folders, keyboard navigation and sizes on the right.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/file-tree.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "fills-blotter",
+      "type": "registry:ui",
+      "title": "Fills Blotter",
+      "description": "A live order fills blotter for brokers and trading desks, streaming executions that land as working and resolve to filled or rejected.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/fills-blotter.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "flow-bars",
+      "type": "registry:ui",
+      "title": "Net Flow Bars",
+      "description": "A net flow bar chart for daily ETF, exchange or wallet inflows and outflows, where dragging across days sums the run.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/flow-bars.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "gantt-mini",
+      "type": "registry:ui",
+      "title": "Gantt Chart",
+      "description": "A compact Gantt chart for sprint and release planning, with a today line and the dates, length and owner of each task on hover.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/gantt-mini.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "graph-comparison",
+      "type": "registry:ui",
+      "title": "Graph Comparison",
+      "description": "A stock comparison chart that indexes up to four tickers to the same start, for relative performance from 1M to 1Y.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/graph-comparison.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "health-gauge",
+      "type": "registry:ui",
+      "title": "Health Gauge",
+      "description": "A gauge chart for margin ratio, fear and greed or liquidity scores, on a 270 degree dial that counts up and cycles metrics on click.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/health-gauge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "heat-calendar",
+      "type": "registry:ui",
+      "title": "Heat Calendar",
+      "description": "A calendar heatmap of daily activity such as transactions, trades or API calls, with a readout on hover and a selected span that totals the days.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/heat-calendar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "historical-eps",
+      "type": "registry:ui",
+      "title": "Historical EPS",
+      "description": "A quarterly EPS chart for stock research and earnings screens, with forecast against reported bars and the surprise on hover.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/historical-eps.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "holdings-table",
+      "type": "registry:ui",
+      "title": "Holdings Table",
+      "description": "A fund holdings table with market value, price, YTD return and portfolio weight bars, sortable by any column, for ETF and wealth apps.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/holdings-table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "inbox",
+      "type": "registry:ui",
+      "title": "Notification Inbox",
+      "description": "A notification inbox for SaaS and trading apps, with unread markers that clear as you read and a mark all as read action.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/inbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "index-card",
+      "type": "registry:ui",
+      "title": "Index Card",
+      "description": "A market index card for the S&P 500, Dow, Nasdaq and Russell, with tabs between indices and an intraday line you can scrub.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/index-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "info-card",
+      "type": "registry:ui",
+      "title": "Info Card",
+      "description": "A small callout card with a title, one line and an action row, for help prompts and upsells in a dashboard sidebar.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/info-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "inline-slider",
+      "type": "registry:ui",
+      "title": "Inline Slider",
+      "description": "A range filter slider with its label and value inside the track, for screeners and GPU marketplaces filtering memory, cores and price.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/inline-slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "kanban-board",
+      "type": "registry:ui",
+      "title": "Kanban Board",
+      "description": "A kanban board for engineering, ops and compliance work with three columns and counts, moving a card forward in one click.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/kanban-board.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "kpi-card-row",
+      "type": "registry:ui",
+      "title": "KPI Card Row",
+      "description": "A KPI card row for SaaS, AI and API dashboards, with metrics like requests and uptime counting up over area charts you can scrub.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/kpi-card-row.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "leverage-ticket",
+      "type": "registry:ui",
+      "title": "Leverage Ticket",
+      "description": "A perpetual futures order ticket with margin, long or short and a leverage slider that updates position size, fees and the liquidation price.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/inline-slider.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/leverage-ticket.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "macbook-frame",
+      "type": "registry:ui",
+      "title": "MacBook Frame",
+      "description": "A MacBook mockup frame for product screenshots and live app embeds on landing pages, pitch decks and fintech case studies.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/macbook-frame.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "macos-dock",
+      "type": "registry:ui",
+      "title": "macOS Dock",
+      "description": "A macOS style app dock with magnifying icons and a ⌘K command menu, for launchers and workspace switchers in trading and AI tools.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/macos-dock.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "market-heatmap",
+      "type": "registry:ui",
+      "title": "Market Heatmap",
+      "description": "A stock market heatmap with tiles sized by market cap and tinted by the daily move, for market overview and trading dashboards.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/market-heatmap.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "market-shelf",
+      "type": "registry:ui",
+      "title": "Market Shelf",
+      "description": "A row of crypto market tiles with price, daily change and a 7 day sparkline, for exchange and portfolio home screens.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/market-shelf.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "market-snapshot",
+      "type": "registry:ui",
+      "title": "Market Snapshot",
+      "description": "A stock price card with periods from 1D to All and a line chart you scrub for the price at any moment, for broker and market apps.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/market-snapshot.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "matrix-ticker-board",
+      "type": "registry:ui",
+      "title": "Matrix Ticker Board",
+      "description": "A dot matrix stock price board drawn on canvas, where changed digits dissolve and redraw on each quote, for trading floors and landing pages.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/matrix-ticker-board.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "modal",
+      "type": "registry:ui",
+      "title": "Modal",
+      "description": "An accessible modal dialog for confirmations like cancelling orders or revoking API keys, with a focus trap and Escape to close.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/modal.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "model-comparison",
+      "type": "registry:ui",
+      "title": "Model Comparison",
+      "description": "An LLM comparison table of quality, latency, cost per million tokens and context window, showing each gap to the best model.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/model-comparison.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "morph-disclosure",
+      "type": "registry:ui",
+      "title": "Morph Disclosure",
+      "description": "An expandable row that opens in place into a short sheet of summary and key facts, for product, strategy or company listings.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/morph-disclosure.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "mouse-trail-cta",
+      "type": "registry:ui",
+      "title": "Mouse-Trail CTA",
+      "description": "A call to action button whose glow is fed by a cursor particle trail, for the landing page hero of an AI or fintech product.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/mouse-trail-cta.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "new-items-pill",
+      "type": "registry:ui",
+      "title": "New Items Pill",
+      "description": "A live trade feed that holds your place while new rows arrive and counts them into a pill, for tapes, alerts and activity feeds.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/new-items-pill.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "news-card",
+      "type": "registry:ui",
+      "title": "News Card",
+      "description": "A market news card that cycles headlines with their source and time, for trading dashboards, broker apps and crypto portals.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/news-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "onboarding-checklist",
+      "type": "registry:ui",
+      "title": "Onboarding Checklist",
+      "description": "An onboarding checklist for developer and fintech products, with steps that check off and a progress bar counting what is done.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/onboarding-checklist.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "order-book",
+      "type": "registry:ui",
+      "title": "Order Book",
+      "description": "A crypto exchange order book with bids, asks and depth bars, reading the cumulative size and value up to any price level.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/order-book.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "order-ticket",
+      "type": "registry:ui",
+      "title": "Order Ticket",
+      "description": "A buy and sell order form for limit and market orders where price, amount and total stay in sync, for crypto exchanges and broker apps.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/order-ticket.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "payment-card",
+      "type": "registry:ui",
+      "title": "Payment Card",
+      "description": "A saved payment card for billing and banking settings that lifts out of its pocket to show the card face, with an update card form.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/payment-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "performance-chart",
+      "type": "registry:ui",
+      "title": "Performance Chart",
+      "description": "A portfolio performance chart against a benchmark index, shaded green while ahead and red while behind, with the gap on any day.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/performance-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "positions-table",
+      "type": "registry:ui",
+      "title": "Positions Table",
+      "description": "An open positions table for futures and margin trading with entry, mark, liquidation price and unrealised P&L, plus hold to close.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/positions-table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "preferences-card",
+      "type": "registry:ui",
+      "title": "Preferences Card",
+      "description": "An account settings card with rows for profile, payment method and notifications, for SaaS, banking and exchange account pages.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/preferences-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "price-scrubber",
+      "type": "registry:ui",
+      "title": "Price Scrubber",
+      "description": "A stock price chart you scrub with a magnet crosshair and price and time badges on the axes, the headline price turning green or red against the open.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/price-scrubber.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "price-target-fan",
+      "type": "registry:ui",
+      "title": "Price Target Fan",
+      "description": "An analyst price target chart for stock research: a year of price history, then projections fanning out to the high, mean and low targets.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/price-target-fan.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "project-card",
+      "type": "registry:ui",
+      "title": "Project Card",
+      "description": "Shared cutout project card with blurred-gradient media and a liquid-metal hover ring.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "metal-fx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/bento-gallery.json",
+        "https://waffle.io/r/cutout-card.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/project-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "project-index",
+      "type": "registry:ui",
+      "title": "Project Index",
+      "description": "A list of companies or projects where each row shows its cover beside the cursor on hover, for fund portfolios and case study pages.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/project-index.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "quick-ticket",
+      "type": "registry:ui",
+      "title": "Quick Ticket",
+      "description": "A watchlist row that expands into a quick order ticket for market and limit orders, for broker and stock trading apps.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/quick-ticket.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "radial-gauge",
+      "type": "registry:ui",
+      "title": "Radial Gauge",
+      "description": "A radial gauge for pass rates like model evals, health checks or compliance tests, with fail, watch and pass bands you can read.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/radial-gauge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "range-navigator",
+      "type": "registry:ui",
+      "title": "Range Navigator",
+      "description": "A price history chart with a range selector minimap; drag the window to pan and pull an edge to zoom, for trading and analytics apps.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/range-navigator.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ratings-radar",
+      "type": "registry:ui",
+      "title": "Ratings Radar",
+      "description": "An analyst ratings chart for stock research pages, spreading strong buy to strong sell on a pentagon pulled toward the consensus.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/ratings-radar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "release-feed",
+      "type": "registry:ui",
+      "title": "Release Feed",
+      "description": "A changelog feed for developer tools and APIs that groups release notes by added, changed and fixed, with copyable versions.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/release-feed.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "request-log",
+      "type": "registry:ui",
+      "title": "API Request Log",
+      "description": "An API request log for developer dashboards, with method, path, status and latency per call and the response body unfolding inline.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/request-log.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "returns-calendar",
+      "type": "registry:ui",
+      "title": "Returns Calendar",
+      "description": "A monthly returns heatmap for funds, strategies and backtests, with a compounded yearly column and spans you select to compound returns.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/returns-calendar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sankey-flow",
+      "type": "registry:ui",
+      "title": "Sankey Diagram",
+      "description": "A Sankey diagram for cash flow, budgets and fund flows, where income pools in one hub and each ribbon width stands for the amount.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sankey-flow.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scatter-plot",
+      "type": "registry:ui",
+      "title": "Scatter Plot",
+      "description": "A risk and return scatter plot of stocks by volatility and yearly return, naming each point with a hairline to both axes.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/scatter-plot.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "screen-shuffle",
+      "type": "registry:ui",
+      "title": "Screen Shuffle",
+      "description": "A stack of product screenshots that rotates the front screen to the back, for SaaS and fintech landing page heroes.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/screen-shuffle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sectors-donut",
+      "type": "registry:ui",
+      "title": "Sectors Donut",
+      "description": "A sector allocation donut for ETF and fund pages that shows each sector weight and dims the rest while you hover one.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sectors-donut.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "segmented-control",
+      "type": "registry:ui",
+      "title": "Segmented Control",
+      "description": "A segmented control for timeframes and view modes like 24h, 7d and 30d, with a thumb that slides between the options.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/segmented-control.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "series-spotlight",
+      "type": "registry:ui",
+      "title": "Series Spotlight",
+      "description": "A multi line chart of twelve crypto assets with one highlighted at a time, for comparing coins without losing the one you track.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/series-spotlight.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "setup-stepper",
+      "type": "registry:ui",
+      "title": "Setup Stepper",
+      "description": "A setup stepper for onboarding flows like domain verification or API setup, with numbered steps down a rail and a Continue action.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/setup-stepper.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:ui",
+      "title": "Sidebar",
+      "description": "A collapsible sidebar navigation for SaaS admin panels and trading dashboards, with accordion sections, an active rail and a mobile drawer.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "simple-chart",
+      "type": "registry:ui",
+      "title": "Mini Price Chart",
+      "description": "A compact crypto price card with one line and one number that follows your pointer, for wallets, exchanges and market widgets.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/simple-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sma-chart",
+      "type": "registry:ui",
+      "title": "SMA Chart",
+      "description": "A stock price chart with 20 and 50 day simple moving average overlays and crosshair scrubbing, for trading and technical analysis screens.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sma-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stacked-bars",
+      "type": "registry:ui",
+      "title": "Stacked Bar Chart",
+      "description": "A stacked bar chart of monthly totals by series, shown with AI inference spend by model, reading value and share on hover.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/stacked-bars.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stat-tile",
+      "type": "registry:ui",
+      "title": "Stat Tile",
+      "description": "Compact stat tiles for trading metrics like net P&L, win rate and Sharpe ratio, each with a sparkline you scrub for any point.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/stat-tile.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "swap-confirm",
+      "type": "registry:ui",
+      "title": "Swap Confirm",
+      "description": "A stock swap confirmation that sells one holding for another, showing the rate and the minimum received before you confirm.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/swap-confirm.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "swap-ticket",
+      "type": "registry:ui",
+      "title": "Swap Ticket",
+      "description": "A token swap widget for DEX and crypto wallet apps, with an editable amount, a flip button, a token picker and slippage settings.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/swap-ticket.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tape-flow",
+      "type": "registry:ui",
+      "title": "Order Flow",
+      "description": "An order flow chart of the last 48 trades as bars sized by volume and coloured by side, for crypto and futures trading terminals.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/tape-flow.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ticker-tape",
+      "type": "registry:ui",
+      "title": "Ticker Tape",
+      "description": "A scrolling stock and crypto ticker tape with BTC, ETH, TAO and NVDA, green up and red down, paused on hover, for headers and trading dashboards.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/ticker-tape.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tool-call-card",
+      "type": "registry:ui",
+      "title": "Tool Call Card",
+      "description": "An AI agent tool call card that shows the arguments, result, duration and status of one call, with a run again action.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/tool-call-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "top-coins",
+      "type": "registry:ui",
+      "title": "Top Coins",
+      "description": "A top cryptocurrencies widget with Bitcoin, Ethereum and Solana prices and sparklines over 3M to 1Y, scrubbable for any week.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/top-coins.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "total-balance",
+      "type": "registry:ui",
+      "title": "Total Balance",
+      "description": "A total balance chart for crypto and banking accounts with windows from 24h to All, reading balance, change and drawdown at any point.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/total-balance.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "trade-journal-table",
+      "type": "registry:ui",
+      "title": "Trade Journal Table",
+      "description": "A trade journal table for crypto and stock traders, with the open position lit and every closed trade settled to a win or loss.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/trade-journal-table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "trade-tape",
+      "type": "registry:ui",
+      "title": "Trade Tape",
+      "description": "A live time and sales tape for trading terminals, streaming prints coloured by side and sized by volume, with block trades highlighted.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/trade-tape.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "uptime-bars",
+      "type": "registry:ui",
+      "title": "Uptime Bars",
+      "description": "A 90 day uptime status chart for APIs and inference services, reading the uptime and incident of any day on hover.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/uptime-bars.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "view-switch",
+      "type": "registry:ui",
+      "title": "View Switch",
+      "description": "A view switcher for desktop, mobile and code previews where only the selected option shows its label, for docs and component galleries.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/view-switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "vitals-strip",
+      "type": "registry:ui",
+      "title": "Key Stats Strip",
+      "description": "A key stats strip for a stock page with price, market cap, index weight, volume and P/E, each figure showing its formula on hover.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/vitals-strip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "volume-profile",
+      "type": "registry:ui",
+      "title": "Volume Profile",
+      "description": "A volume profile chart of traded volume by price with the point of control and value area, for futures and crypto traders.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/volume-profile.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "wallet-drawer",
+      "type": "registry:ui",
+      "title": "Wallet Drawer",
+      "description": "A crypto wallet drawer with holdings, DeFi positions and activity, plus send, receive and settings views, for web3 apps.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [
+        "https://waffle.io/r/segmented-control.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/wallet-drawer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "watchlist-stack",
+      "type": "registry:ui",
+      "title": "Watchlist Stack",
+      "description": "A stock watchlist with an intraday sparkline, price and daily move per ticker, scrubbable for the price at any moment.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/watchlist-stack.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "product-rail-gallery",
+      "type": "registry:ui",
+      "title": "Product Rail Gallery",
+      "description": "An interactive clothing rail hero gallery with physical drag physics, 3D rotations, and hanger interactions for high-end fashion and commerce stores.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/product-rail-gallery.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/demo.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sushi-conveyor-menu",
+      "type": "registry:ui",
+      "title": "Sushi Conveyor Menu",
+      "description": "An interactive 3D kaiten sushi conveyor belt menu with physical drag physics, animated stadium loop, tier color rings, and modal dish inspection.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sushi-conveyor-menu.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/usage.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "focus-mode",
+      "type": "registry:ui",
+      "title": "Focus mode",
+      "description": "Add the \"Focus mode\" animated component to my project.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/focus-mode.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "plan-switch",
+      "type": "registry:ui",
+      "title": "Plan switch",
+      "description": "Add the \"Plan switch\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/plan-switch.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "letter-limit",
+      "type": "registry:ui",
+      "title": "Letter limit",
+      "description": "Add the \"Letter limit\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/letter-limit.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pull-cord",
+      "type": "registry:ui",
+      "title": "Pull cord",
+      "description": "Add the \"Pull cord\" animated component to my project.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/pull-cord.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "morph-tooltip",
+      "type": "registry:ui",
+      "title": "Morph tooltip",
+      "description": "Add the \"Morph tooltip\" animated component to my project.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/morph-tooltip.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "spring-dropdown",
+      "type": "registry:ui",
+      "title": "Spring dropdown",
+      "description": "Add the \"Spring dropdown\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/spring-dropdown.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "file-drop",
+      "type": "registry:ui",
+      "title": "File drop",
+      "description": "Add the \"File drop\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/file-drop.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "command-button",
+      "type": "registry:ui",
+      "title": "Command button",
+      "description": "Add the \"Command button\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/command-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "morph-island",
+      "type": "registry:ui",
+      "title": "Morph island",
+      "description": "Add the \"Morph island\" animated component to my project.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/morph-island.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "goo-menu",
+      "type": "registry:ui",
+      "title": "Goo menu",
+      "description": "Add the \"Goo menu\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/goo-menu.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "jelly-slider",
+      "type": "registry:ui",
+      "title": "Jelly slider",
+      "description": "Add the \"Jelly slider\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/jelly-slider.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hold-to-publish",
+      "type": "registry:ui",
+      "title": "Hold to publish",
+      "description": "<!-- Waffle UI Motion Component -->",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/hold-to-publish.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "swipe-deck",
+      "type": "registry:ui",
+      "title": "Swipe deck",
+      "description": "Add the \"Swipe deck\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/swipe-deck.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "springy-input",
+      "type": "registry:ui",
+      "title": "Springy input",
+      "description": "Add the \"Springy input\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/springy-input.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "rubber-dock",
+      "type": "registry:ui",
+      "title": "Rubber dock",
+      "description": "Add the \"Rubber dock\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/rubber-dock.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "parallax-ticket",
+      "type": "registry:ui",
+      "title": "Parallax ticket",
+      "description": "Add the \"Parallax ticket\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/parallax-ticket.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "glass-lens",
+      "type": "registry:ui",
+      "title": "Glass lens",
+      "description": "Add the \"Glass lens\" animated component to my project.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/glass-lens.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pull-to-refresh",
+      "type": "registry:ui",
+      "title": "Pull to refresh",
+      "description": "Add the \"Pull to refresh\" animated component to my project.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/pull-to-refresh.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "word-roll",
+      "type": "registry:ui",
+      "title": "Word roll",
+      "description": "Add the \"Word roll\" animated component to my project.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/word-roll.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "weight-wave",
+      "type": "registry:ui",
+      "title": "Weight wave",
+      "description": "Add the \"Weight wave\" animated component to my project.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/weight-wave.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "goo-morph",
+      "type": "registry:ui",
+      "title": "Goo morph",
+      "description": "Add the \"Goo morph\" animated component to my project.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/goo-morph.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scramble-text",
+      "type": "registry:ui",
+      "title": "Scramble text",
+      "description": "<!-- Waffle UI Motion Component -->",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/scramble-text.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "read-along",
+      "type": "registry:ui",
+      "title": "Read along",
+      "description": "Add the \"Read along\" animated component to my project.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/read-along.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "roll-links",
+      "type": "registry:ui",
+      "title": "Roll links",
+      "description": "Add the \"Roll links\" animated component to my project.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/roll-links.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "prompt-box",
+      "type": "registry:ui",
+      "title": "Prompt box",
+      "description": "Add the \"Prompt box\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/prompt-box.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "streaming-reply",
+      "type": "registry:ui",
+      "title": "Streaming reply",
+      "description": "Add the \"Streaming reply\" animated component to my project.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/streaming-reply.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ghost-suggestion",
+      "type": "registry:ui",
+      "title": "Ghost suggestion",
+      "description": "Add the \"Ghost suggestion\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/ghost-suggestion.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "goo-thinking",
+      "type": "registry:ui",
+      "title": "Goo thinking",
+      "description": "Add the \"Goo thinking\" animated component to my project.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/goo-thinking.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "expand-card",
+      "type": "registry:ui",
+      "title": "Expand card",
+      "description": "Add the \"Expand card\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/expand-card.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "fan-cards",
+      "type": "registry:ui",
+      "title": "Fan cards",
+      "description": "Add the \"Fan cards\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/fan-cards.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stat-card",
+      "type": "registry:ui",
+      "title": "Stat card",
+      "description": "Add the \"Stat card\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/stat-card.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "profile-card",
+      "type": "registry:ui",
+      "title": "Profile card",
+      "description": "Add the \"Profile card\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/profile-card.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "magnetic-button",
+      "type": "registry:ui",
+      "title": "Magnetic button",
+      "description": "<!-- Waffle UI Motion Component -->",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/magnetic-button.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "loading-to-success",
+      "type": "registry:ui",
+      "title": "Loading to success",
+      "description": "<!-- Waffle UI Motion Component -->",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/loading-to-success.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:ui",
+      "title": "Copy button",
+      "description": "Add the \"Copy button\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/copy-button.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "like-burst",
+      "type": "registry:ui",
+      "title": "Like burst",
+      "description": "Add the \"Like burst\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/like-burst.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tab-pill",
+      "type": "registry:ui",
+      "title": "Tab pill",
+      "description": "Add the \"Tab pill\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/tab-pill.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bottom-bar",
+      "type": "registry:ui",
+      "title": "Bottom bar",
+      "description": "Add the \"Bottom bar\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/bottom-bar.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dynamic-menu",
+      "type": "registry:ui",
+      "title": "Dynamic menu",
+      "description": "Add the \"Dynamic menu\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/dynamic-menu.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-collapse",
+      "type": "registry:ui",
+      "title": "Sidebar collapse",
+      "description": "Add the \"Sidebar collapse\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/sidebar-collapse.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pagination-dots",
+      "type": "registry:ui",
+      "title": "Pagination dots",
+      "description": "Add the \"Pagination dots\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/pagination-dots.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "command-palette",
+      "type": "registry:ui",
+      "title": "Command palette",
+      "description": "Add the \"Command palette\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/command-palette.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "step-progress",
+      "type": "registry:ui",
+      "title": "Step progress",
+      "description": "Add the \"Step progress\" animated component to my project.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/step-progress.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "otp-code",
+      "type": "registry:ui",
+      "title": "OTP code",
+      "description": "Add the \"OTP code\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/otp-code.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle-switch",
+      "type": "registry:ui",
+      "title": "Toggle switch",
+      "description": "Add the \"Toggle switch\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/toggle-switch.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "star-rating",
+      "type": "registry:ui",
+      "title": "Star rating",
+      "description": "<!-- Waffle UI Motion Component -->",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/star-rating.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tag-input",
+      "type": "registry:ui",
+      "title": "Tag input",
+      "description": "Add the \"Tag input\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/tag-input.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "number-stepper",
+      "type": "registry:ui",
+      "title": "Number stepper",
+      "description": "Add the \"Number stepper\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/number-stepper.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "range-slider",
+      "type": "registry:ui",
+      "title": "Range slider",
+      "description": "Add the \"Range slider\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/range-slider.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "password-strength",
+      "type": "registry:ui",
+      "title": "Password strength",
+      "description": "Add the \"Password strength\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/password-strength.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox-list",
+      "type": "registry:ui",
+      "title": "Checkbox list",
+      "description": "Add the \"Checkbox list\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/waffle/checkbox-list.html",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "detent-dial",
+      "type": "registry:ui",
+      "title": "Detent dial",
+      "description": "Add the \"Detent dial\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/detent-dial.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "siri-orb",
+      "type": "registry:ui",
+      "title": "Siri orb",
+      "description": "Add the \"Siri orb\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/siri-orb.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "agent-steps",
+      "type": "registry:ui",
+      "title": "Agent steps",
+      "description": "Add the \"Agent steps\" animated component to my project.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/agent-steps.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hold-button",
+      "type": "registry:ui",
+      "title": "Hold button",
+      "description": "Add the \"Hold button\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/hold-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "exposure-slider",
+      "type": "registry:ui",
+      "title": "Exposure slider",
+      "description": "Add the \"Exposure slider\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/exposure-slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "boarding-pass",
+      "type": "registry:ui",
+      "title": "Boarding pass",
+      "description": "Add the \"Boarding pass\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/boarding-pass.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "marker-text",
+      "type": "registry:ui",
+      "title": "Marker text",
+      "description": "Add the \"Marker text\" animated component to my project.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/marker-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "smooth-tab",
+      "type": "registry:ui",
+      "title": "Smooth tab",
+      "description": "Add the \"Smooth tab\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/smooth-tab.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "unlock-face-id",
+      "type": "registry:ui",
+      "title": "Unlock Face ID",
+      "description": "Add the \"Unlock Face ID\" animated component to my project.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/unlock-face-id.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slide-to-confirm",
+      "type": "registry:ui",
+      "title": "Slide to confirm",
+      "description": "Add the \"Slide to confirm\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/slide-to-confirm.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "notification-stack",
+      "type": "registry:ui",
+      "title": "Notification stack",
+      "description": "Add the \"Notification stack\" animated component to my project.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/notification-stack.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "wheel-picker",
+      "type": "registry:ui",
+      "title": "Wheel picker",
+      "description": "Add the \"Wheel picker\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/wheel-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dynamic-text",
+      "type": "registry:ui",
+      "title": "Dynamic text",
+      "description": "Add the \"Dynamic text\" animated component to my project.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/dynamic-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "voice-input",
+      "type": "registry:ui",
+      "title": "Voice input",
+      "description": "Add the \"Voice input\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/voice-input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tool-approval",
+      "type": "registry:ui",
+      "title": "Tool approval",
+      "description": "Add the \"Tool approval\" animated component to my project.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/tool-approval.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toolbar",
+      "type": "registry:ui",
+      "title": "Toolbar",
+      "description": "Add the \"Toolbar\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/toolbar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scrubber",
+      "type": "registry:ui",
+      "title": "Scrubber",
+      "description": "Add the \"Scrubber\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/scrubber.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cart-button",
+      "type": "registry:ui",
+      "title": "Cart button",
+      "description": "Add the \"Cart button\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/cart-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "page-flip",
+      "type": "registry:ui",
+      "title": "Page flip",
+      "description": "Add the \"Page flip\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/page-flip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "signature-pad",
+      "type": "registry:ui",
+      "title": "Signature pad",
+      "description": "Add the \"Signature pad\" animated component to my project.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/signature-pad.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "undo-button",
+      "type": "registry:ui",
+      "title": "Undo button",
+      "description": "Add the \"Undo button\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/undo-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card-field",
+      "type": "registry:ui",
+      "title": "Card field",
+      "description": "Add the \"Card field\" animated component to my project.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/card-field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stack-panel",
+      "type": "registry:ui",
+      "title": "Stack panel",
+      "description": "Add the \"Stack panel\" animated component to my project.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/stack-panel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "typewriter",
+      "type": "registry:ui",
+      "title": "Typewriter",
+      "description": "Add the \"Typewriter\" animated component to my project.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/typewriter.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "thinking-text",
+      "type": "registry:ui",
+      "title": "Thinking text",
+      "description": "Add the \"Thinking text\" animated component to my project.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/thinking-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "glass-player",
+      "type": "registry:ui",
+      "title": "Glass player",
+      "description": "Add the \"Glass player\" animated component to my project.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/glass-player.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bell-button",
+      "type": "registry:ui",
+      "title": "Bell button",
+      "description": "Add the \"Bell button\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/bell-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "morph-popover",
+      "type": "registry:ui",
+      "title": "Morph popover",
+      "description": "Add the \"Morph popover\" animated component to my project.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/morph-popover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "task-list",
+      "type": "registry:ui",
+      "title": "Task list",
+      "description": "Add the \"Task list\" animated component to my project.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/task-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "music-toggle",
+      "type": "registry:ui",
+      "title": "Music toggle",
+      "description": "Add the \"Music toggle\" animated component to my project.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/music-toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ai-learning-meetup-footer-pestgard",
+      "type": "registry:ui",
+      "title": "AI Learning Meetup Header - PestGuard",
+      "description": "A full-screen video hero for an AI learning meetup, with a slate blue serif brand name, a two-line headline announcing the 2026 event and outline pill links that fill blue on hover.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/ai-learning-meetup-footer-pestgard.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "service-header-pestguard",
+      "type": "registry:ui",
+      "title": "Services - PestGuard",
+      "description": "A services section showcasing termite, rodent, bedbug, and mosquito control with icon cards. Helps homeowners find the right treatment for their pest.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/service-header-pestguard.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "construction-companies-header-brizon",
+      "type": "registry:ui",
+      "title": "Construction Companies Header - Brizon",
+      "description": "Build better with Brixzon, a trusted construction company providing professional contracting, quality workmanship, and dependable solutions for projects of every scale.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/construction-companies-header-brizon.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ai-seo-agency-header-orbito",
+      "type": "registry:ui",
+      "title": "AI SEO Agency Header - Orbito",
+      "description": "A modern AI SEO hero section designed to showcase intelligent search strategies, AI-powered optimization, and measurable organic growth. Combines bold messaging, futuristic visuals, and clear calls-to-action to help brands become more visible across modern search experiences.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/ai-seo-agency-header-orbito.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "services-growlio",
+      "type": "registry:ui",
+      "title": "Services - Growlio",
+      "description": "A comprehensive services section designed to showcase social media strategy, content creation, community management, paid advertising, and influencer marketing. Clearly presents the solutions that help brands grow, engage, and convert their audience.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/services-growlio.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "blogs-luxterra",
+      "type": "registry:ui",
+      "title": "Blogs - Luxterra",
+      "description": "Explore useful real estate insights, market trends, buying guides, investment tips, and property advice designed to help buyers and investors make smarter decisions.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/blogs-luxterra.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "faqs-luxterra",
+      "type": "registry:ui",
+      "title": "FAQs - Luxterra",
+      "description": "Find clear answers about property listings, pricing, viewings, buying processes, financing, and real estate services to make your property search simpler and more informed.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/faqs-luxterra.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "juice-ecommerce-header-strip",
+      "type": "registry:ui",
+      "title": "Juice Ecommerce Header - Strip",
+      "description": "Three frosted ingredient cards line up opposite a five-line condensed headline in this black juice hero section, over a full-bleed drink video and a soft peach glow, with a navbar that shrinks into a blurred bar on scroll. Ideal for beverage brands, energy drink startups, and wellness shops.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/juice-ecommerce-header-strip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "footer-glimpse",
+      "type": "registry:ui",
+      "title": "Footer - Glimpse",
+      "description": "Explore AI-powered smart glass solutions with advanced analytics, seamless integrations, flexible pricing, expert resources and newsletter updates for smarter modern spaces.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/footer-glimpse.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "feature-work-benjamen",
+      "type": "registry:ui",
+      "title": "Feature Work Benjamen",
+      "description": "A featured work section laid out as a two-by-two project grid with alternating card heights, rounded covers that tilt and zoom on hover, and uppercase titles rising letter by letter beside muted years. Perfect for brand strategists, social media freelancers, and creative studios.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/feature-work-benjamen.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "features-01-learnai",
+      "type": "registry:ui",
+      "title": "Features 01 Learn.AI",
+      "description": "An AI call feedback features section with a wide app screenshot that glides up on scroll, a bordered row of ten meeting and chat logos including Zoom, Slack, Teams, and WhatsApp, and a pulsing green status dot. Perfect for call coaching tools, meeting assistants, and AI speaking tutors.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/features-01-learnai.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "how-it-works-creationai",
+      "type": "registry:ui",
+      "title": "How it works Creation.AI",
+      "description": "A light, rail-framed AI thumbnail how it works section with three alternating steps and clickable mock demos: a draft type switcher with an upload bar, a laser scan with pulsing heatmaps, and a desktop or mobile YouTube feed preview. Ideal for AI design tools, CTR analytics apps, and video editors.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/how-it-works-creationai.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "features-02-nexvpn",
+      "type": "registry:ui",
+      "title": "Features 02 NexVPN",
+      "description": "A data protection features section that opens with an autoplaying video orb tucked behind an oversized heading, then two image-topped cards on fast connections and secure technology that take on a soft orange halo on hover. Built for VPN services, encryption tools, and cybersecurity SaaS products.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/features-02-nexvpn.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sling-slider",
+      "type": "registry:ui",
+      "title": "Sling Slider",
+      "description": "A slider you can drag, or sling: pull the ball back and let it fly to the value.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sling-slider.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/sling-slider.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "presence-cards",
+      "type": "registry:ui",
+      "title": "Presence Cards",
+      "description": "Two cards on a shared canvas, worked on live by four people at once.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/presence-cards.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/presence-cards.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "theme-switch",
+      "type": "registry:ui",
+      "title": "Theme Switch",
+      "description": "A theme toggle that rains, drips or sets off fireworks to change the theme.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/theme-switch.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/theme-switch-engine.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/theme-switch.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "search-card",
+      "type": "registry:ui",
+      "title": "Search Card",
+      "description": "A centred search bar that rises and morphs open into a card of recent searches.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/search-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/search-card.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "desk-computer",
+      "type": "registry:ui",
+      "title": "Desk Computer",
+      "description": "A late-90s desk computer in true isometric that you can actually use.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/desk-computer.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/desk-computer-engine.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/desk-computer.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "copy-paste-pad",
+      "type": "registry:ui",
+      "title": "Copy Paste Pad",
+      "description": "A 3-D aluminium macro pad whose ⌘C and ⌘V copy and paste the theme.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "three@^0.186.1",
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/copy-paste-pad.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/copy-paste-pad.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress-image",
+      "type": "registry:ui",
+      "title": "Progress Image",
+      "description": "A rollout card whose photograph is the progress bar.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/progress-image.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/progress-image.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "prompt-composer",
+      "type": "registry:ui",
+      "title": "Prompt Composer",
+      "description": "An assistant's field with its quick actions fanned out behind it.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/prompt-composer.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/prompt-composer.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dynamic-drop-zone",
+      "type": "registry:ui",
+      "title": "Dynamic Drop Zone",
+      "description": "A file drop zone that turns into a magnetic black hole.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/dynamic-drop-zone.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/dynamic-drop-zone.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lamp-switch",
+      "type": "registry:ui",
+      "title": "Lamp Switch",
+      "description": "A hanging ceramic lamp that swings on a cord and toggles with a liquid switch.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/lamp-switch.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/lamp-switch.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "joystick",
+      "type": "registry:ui",
+      "title": "Joystick",
+      "description": "A pixel-art arcade stick you can grab, push to the gate and let snap back.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/joystick.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/joystick.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chips",
+      "type": "registry:ui",
+      "title": "Chips",
+      "description": "A selection list of 3D chips that press into the surface.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/chips.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/chips.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "otp-input",
+      "type": "registry:ui",
+      "title": "Egg OTP",
+      "description": "A one-time-code field made of eggs that crack on a wrong code.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/otp-input.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/otp-input.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "reader-card",
+      "type": "registry:ui",
+      "title": "Reader Card",
+      "description": "A story card that scrolls in place and morphs into a liquid-glass reader.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/reader-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/reader-card-glass.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/reader-card.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "file-box",
+      "type": "registry:ui",
+      "title": "File Box",
+      "description": "A cardboard file box whose folders lift out by their tabs.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/file-box.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/file-box.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "task-card",
+      "type": "registry:ui",
+      "title": "Task Card",
+      "description": "A task with subtasks on a connector tree, progress, priority and status.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/task-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/task-card.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "magnify",
+      "type": "registry:ui",
+      "title": "Magnify",
+      "description": "A type specimen you inspect with a real magnifying glass.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/magnify.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/magnify.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "calendar-card",
+      "type": "registry:ui",
+      "title": "Calendar",
+      "description": "A month card where the selected day glides from date to date.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/calendar-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/calendar-card.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "swap-card",
+      "type": "registry:ui",
+      "title": "Swap Card",
+      "description": "A token swap card where every number rolls and the button is liquid.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/swap-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/swap-card.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "thermal-dial",
+      "type": "registry:ui",
+      "title": "Thermal Dial",
+      "description": "A thermal dial that undulates with heat and rolls through the seasons.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/thermal-dial.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/thermal-dial.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "weather",
+      "type": "registry:ui",
+      "title": "Weather",
+      "description": "A weather square that opens out into a five-day forecast.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/weather.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/weather.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "taxi",
+      "type": "registry:ui",
+      "title": "Taxi",
+      "description": "Hail a cab in one tap, and ride the whole trip on one card.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/taxi.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/taxi.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "balance-card",
+      "type": "registry:ui",
+      "title": "Balance Card",
+      "description": "A counting balance, a liquid currency selector and a drawer that settles.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/balance-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/balance-card.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cart-card",
+      "type": "registry:ui",
+      "title": "Add To Cart",
+      "description": "A product card that is only a photo until you open it.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/cart-card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/cart-card.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "liquid-voice",
+      "type": "registry:ui",
+      "title": "Liquid Voice",
+      "description": "A voice-input pill of real liquid glass that stretches into a recorder.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/liquid-voice.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/liquid-voice.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "recorder",
+      "type": "registry:ui",
+      "title": "Recorder",
+      "description": "A voice recorder with a waveform that scrolls under the playhead.",
+      "categories": [
+        "Inputs & Forms"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/recorder.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/recorder.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "selection-list",
+      "type": "registry:ui",
+      "title": "Selection List",
+      "description": "A single-choice list whose halves snap together like magnets.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/selection-list.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/selection-list.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chat-room",
+      "type": "registry:ui",
+      "title": "Chat Room",
+      "description": "A stack of faces that morphs into a voice chat card, and back.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/chat-room.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/chat-room.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "liquid-tabs",
+      "type": "registry:ui",
+      "title": "Liquid Tabs",
+      "description": "A notifications card whose active tab is liquid, flowing from tab to tab.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/liquid-tabs.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/liquid-tabs.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "add-member",
+      "type": "registry:ui",
+      "title": "Add Member",
+      "description": "Pick people for a project, and watch their faces fly into the stack.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/add-member.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/add-member.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "session-list",
+      "type": "registry:ui",
+      "title": "Count down",
+      "description": "A session broken into blocks, counting down in real time.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/session-list.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/session-list.css",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "torn-poster-footer",
+      "type": "registry:ui",
+      "title": "Torn Poster Footer",
+      "description": "A coloured sheet holds the chrome, back to top, socials, a monogram, copy-email, a newsletter field, an availability line, a live local clock and link columns, and its bottom has been ripped away from a glossy pushpin to show your brand printed on the paper underneath. A drawn tear with curled flaps, fibre rim and grain, and an opening that assembles on scroll. Your brand, links and colours.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/torn-poster-footer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": "Slide-over Sheet Drawer",
+      "description": "Extends the Dialog component to display content that complements the main screen.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "carousel",
+      "type": "registry:ui",
+      "title": "Motion Carousel",
+      "description": "A motion carousel with previous and next navigation buttons and touch swiping.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/carousel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "title": "Command Palette (CMDK)",
+      "description": "Fast, composable, unstyled command palette menu for React.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/command.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "resizable",
+      "type": "registry:ui",
+      "title": "Resizable Panels Group",
+      "description": "Accessible resizable panel groups and layout splitters with draggable handles.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/resizable.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lamp-section-header",
+      "type": "registry:ui",
+      "title": "Lamp Section Header",
+      "description": "Glowing linear lamp effect casting downward volumetric light rays over high-impact headlines and section titles.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/lamp-section-header.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "interactive-bento-gallery",
+      "type": "registry:ui",
+      "title": "Interactive Bento Gallery",
+      "description": "A high-quality Interactive Bento Gallery component built for modern web applications.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/interactive-bento-gallery.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "mac-os-dock",
+      "type": "registry:ui",
+      "title": "Mac Os Dock",
+      "description": "A high-quality Mac Os Dock component built for modern web applications.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/mac-os-dock.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "title": "Dropdown Menu",
+      "description": "Displays a menu of actions or functions triggered by a button.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "Displays rich floating content in a portal, triggered by a button click.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/popover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "background-beams",
+      "type": "registry:ui",
+      "title": "Background Beams",
+      "description": "Geometric canvas background beams radiating animated light rays across dark sections with gradient illumination.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/background-beams.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hero-parallax",
+      "type": "registry:ui",
+      "title": "Hero Parallax",
+      "description": "Multi-tier scroll-driven parallax grid of product and project cards with 3D rotation, perspective depth, and smooth spring tracking.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/hero-parallax.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "market-watchlist",
+      "type": "registry:ui",
+      "title": "Market Watchlist",
+      "description": "A high-quality Market Watchlist component built for modern web applications.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/market-watchlist.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sticker-footer-with-script-wordmark",
+      "type": "registry:ui",
+      "title": "Sticker Footer With Script Wordmark",
+      "description": "A cream frame with a starburst nav link, script logo and chat bubble, a cobalt panel with jobs, office and contact columns, and a giant script wordmark that writes itself and sinks into the panel edge under die-cut stickers (wow burst, smiley, heart, daisy, camera). ",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sticker-footer-with-script-wordmark.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "mock-browser-window",
+      "type": "registry:ui",
+      "title": "Mock Browser Window",
+      "description": "A high-quality Mock Browser Window component built for modern web applications.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/mock-browser-window.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "parallax-effect",
+      "type": "registry:ui",
+      "title": "Parallax Effect",
+      "description": "A multi-layer 3D depth parallax component featuring smooth pointer tilt physics, scroll-linked depth tracking, and luminous ambient atmospheric layers.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/parallax-effect.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hero-video-dialog",
+      "type": "registry:ui",
+      "title": "Hero Video Dialog",
+      "description": "Hero video thumbnail with smooth modal dialog expansion and spring physics.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/hero-video-dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "infinite-moving-cards",
+      "type": "registry:ui",
+      "title": "Infinite Moving Cards",
+      "description": "Auto-scrolling infinite card marquee carousel with speed control.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/infinite-moving-cards.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "animated-circular-progress-bar",
+      "type": "registry:ui",
+      "title": "Animated Circular Progress Bar",
+      "description": "Circular SVG progress ring with animated gauge value and gradient fill.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/animated-circular-progress-bar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "agency-hero-section",
+      "type": "registry:ui",
+      "title": "Agency Hero Section",
+      "description": "A full-width agency landing page hero with an animated headline, CTA button, trust avatars, star rating, a sticky navigation header with mobile sheet menu, and a marquee of client logos.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/agency-hero-section.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "mountain-footer-with-dithered-ridges",
+      "type": "registry:ui",
+      "title": "Mountain Footer With Dithered Ridges",
+      "description": "Mountain footer over a range of ridges printed in ordered dither: six ridges recede into drifting valley mist and dissolve upward into the paper, while the brand, tagline, socials and link columns sit in a hairline frame above. On arrival the range develops like a print in the tray, and the pointer parts the mist. Presets and colours, honours reduced motion.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/mountain-footer-with-dithered-ridges.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tracing-beam",
+      "type": "registry:ui",
+      "title": "Tracing Beam",
+      "description": "Scroll-driven tracing beam container with SVG gradient indicator.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/tracing-beam.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ticket-confirmation-card",
+      "type": "registry:ui",
+      "title": "Ticket Confirmation Card",
+      "description": "Digital receipt-style confirmation card with success animation, ticket ID, payment details, Mastercard chip, and barcode scanner layout. Matches 21st.dev community design.",
+      "categories": [
+        "Trading & Crypto"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/ticket-confirmation-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "meteors",
+      "type": "registry:ui",
+      "title": "Meteors",
+      "description": "Animated meteor shower streaks passing across dark cards with fading trails.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/meteors.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "typewriter-effect",
+      "type": "registry:ui",
+      "title": "Typewriter Effect",
+      "description": "Dynamic typewriter text generator with highlighting and cursor.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/typewriter-effect.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chart-candlestick-pro",
+      "type": "registry:ui",
+      "title": "Chart Candlestick Pro",
+      "description": "Professional financial candlestick chart with timeframe switcher and volume indicators.",
+      "categories": [
+        "Charts & Data Viz"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/chart-candlestick-pro.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sparkles-core",
+      "type": "registry:ui",
+      "title": "Sparkles Core Engine",
+      "description": "High-density particle sparkles canvas engine for heroic backgrounds.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sparkles-core.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "skincare-product-shelf",
+      "type": "registry:ui",
+      "title": "Skincare Product Shelf",
+      "description": "A shoppable skincare wall that turns into a full product page. Twelve photoreal cosmetics, drawn entirely in SVG with glossy reflections, ridged caps and see-through glass, sit on floating shelves. Click one and it glides off the shelf, turns as its label wraps around the bottle.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/skincare-product-shelf.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "place-card",
+      "type": "registry:ui",
+      "title": "Place Card",
+      "description": "A visually polished card component for displaying travel destinations or listings. It includes an image carousel, rating, tags, and booking information, with smooth animations powered by framer-motion.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/place-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "particles",
+      "type": "registry:ui",
+      "title": "Particles",
+      "description": "A high-performance interactive canvas particle background with smooth velocity and connection physics.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/particles.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "globe",
+      "type": "registry:ui",
+      "title": "Interactive 3D Globe",
+      "description": "An interactive 3D WebGL globe with location arcs and rotation physics.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/globe.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "confetti",
+      "type": "registry:ui",
+      "title": "Confetti Cannon",
+      "description": "Full canvas celebratory confetti burst with custom velocity and particle angles.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/confetti.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "line-shadow-text",
+      "type": "registry:ui",
+      "title": "Line Shadow Text",
+      "description": "A text typography component with an animated moving line shadow.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/line-shadow-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lens",
+      "type": "registry:ui",
+      "title": "Lens",
+      "description": "An interactive magnifying lens inspection effect following cursor coordinates.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/lens.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "shine-border",
+      "type": "registry:ui",
+      "title": "Shine Border",
+      "description": "An animated gradient border line tracing the perimeter of a container.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/shine-border.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sparkles-text",
+      "type": "registry:ui",
+      "title": "Sparkles Text",
+      "description": "Dynamic star sparkles bursting around animated text headings.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sparkles-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "animated-list",
+      "type": "registry:ui",
+      "title": "Animated List",
+      "description": "Notifications feed that smoothly scrolls new items in with spring animations.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/animated-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cool-mode",
+      "type": "registry:ui",
+      "title": "Cool Mode",
+      "description": "Click particle burst effect for buttons and links with custom particle emojis.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/cool-mode.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "animated-shiny-text",
+      "type": "registry:ui",
+      "title": "Animated Shiny Text",
+      "description": "Text with a glossy light shimmer passing across continuously.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/animated-shiny-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-01",
+      "type": "registry:ui",
+      "title": "App Sidebar Collapsible",
+      "description": "Collapsible application sidebar with organization switcher, search, and navigation menu.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-01.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pointer",
+      "type": "registry:ui",
+      "title": "Pointer",
+      "description": "Custom animated cursor pointer tracking component with velocity trailing.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/pointer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bento-grid",
+      "type": "registry:ui",
+      "title": "Bento Grid",
+      "description": "Asymmetric bento grid layout with hover spotlight interactions and responsive columns.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/bento-grid.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pulsating-button",
+      "type": "registry:ui",
+      "title": "Pulsating Button",
+      "description": "An animated button with a pulsating glow effect that captures user attention.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/pulsating-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "marquee",
+      "type": "registry:ui",
+      "title": "Marquee",
+      "description": "An infinite scrolling horizontal or vertical carousel of cards, logos, or testimonials.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/marquee.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aurora-text",
+      "type": "registry:ui",
+      "title": "Aurora Text",
+      "description": "A text component with a vibrant aurora gradient effect shifting smoothly.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/aurora-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "flickering-grid",
+      "type": "registry:ui",
+      "title": "Flickering Grid",
+      "description": "A canvas grid with randomized flickering cells and customizable opacity.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/flickering-grid.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "shimmer-button",
+      "type": "registry:ui",
+      "title": "Shimmer Button",
+      "description": "A button with an animated light shimmer border effect for calls-to-action.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/shimmer-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "morphing-text",
+      "type": "registry:ui",
+      "title": "Morphing Text",
+      "description": "A dynamic text morphing transition that blurs and reshapes between words.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/morphing-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "retro-grid",
+      "type": "registry:ui",
+      "title": "Retro Grid",
+      "description": "A retro 80s synthwave perspective grid with horizon fade and smooth scanlines.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/retro-grid.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hyper-text",
+      "type": "registry:ui",
+      "title": "Hyper Text",
+      "description": "Scrambled character reveal animation that un-scrambles on hover or load.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/hyper-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "icon-cloud",
+      "type": "registry:ui",
+      "title": "Icon Cloud",
+      "description": "Interactive 3D rotating tag and icon sphere rendered with HTML5 canvas.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/icon-cloud.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "border-beam",
+      "type": "registry:ui",
+      "title": "Border Beam",
+      "description": "An animated beam that travels along the border of a container continuously.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/border-beam.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "animated-beam",
+      "type": "registry:ui",
+      "title": "Animated Beam",
+      "description": "Bi-directional animated gradient beam connecting SVG nodes in flow diagrams.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/animated-beam.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "magic-card",
+      "type": "registry:ui",
+      "title": "Magic Card",
+      "description": "A spotlight effect that follows your mouse cursor and highlights borders on hover.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/magic-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "code-comparison",
+      "type": "registry:ui",
+      "title": "Code Comparison",
+      "description": "Side-by-side interactive code before and after comparison slider.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/code-comparison.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "typing-animation",
+      "type": "registry:ui",
+      "title": "Typing Animation",
+      "description": "A typewriter effect that types out text sequentially with blinking caret.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/typing-animation.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-03",
+      "type": "registry:ui",
+      "title": "Nested Submenu Sidebar",
+      "description": "Sidebar with collapsible nested sub-menus and chevron indicators.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-03.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-07",
+      "type": "registry:ui",
+      "title": "Calendar Integrated Sidebar",
+      "description": "Sidebar with calendar integration and team schedules.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-07.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dock",
+      "type": "registry:ui",
+      "title": "macOS Dock",
+      "description": "macOS-style interactive icon dock with magnification physics on cursor hover.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/dock.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "orbiting-circles",
+      "type": "registry:ui",
+      "title": "Orbiting Circles",
+      "description": "Animated concentric circles orbiting around a central avatar or icon.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/orbiting-circles.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "warp-background",
+      "type": "registry:ui",
+      "title": "Warp Background",
+      "description": "A container with a time warping background effect and radial grid distortions.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/warp-background.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scroll-progress",
+      "type": "registry:ui",
+      "title": "Scroll Progress",
+      "description": "Animated progress bar showing the scroll completion across the viewport.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/scroll-progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "interactive-grid-pattern",
+      "type": "registry:ui",
+      "title": "Interactive Grid Pattern",
+      "description": "An interactive SVG grid pattern that highlights on cursor hover.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/interactive-grid-pattern.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "blur-fade",
+      "type": "registry:ui",
+      "title": "Blur Fade",
+      "description": "Smooth scroll-triggered blur and opacity reveal for staggered content entries.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/blur-fade.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar-circles",
+      "type": "registry:ui",
+      "title": "Avatar Circles",
+      "description": "Stacked avatar circles with counter badge and interactive hover states.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/avatar-circles.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "number-ticker",
+      "type": "registry:ui",
+      "title": "Number Ticker",
+      "description": "Smooth animated counter incrementing to target numbers on view entry.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/number-ticker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ripple",
+      "type": "registry:ui",
+      "title": "Ripple Effect",
+      "description": "Concentric animated pulse ripple waves emanating from center outwards.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/ripple.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tweet-card",
+      "type": "registry:ui",
+      "title": "Tweet Card",
+      "description": "High-fidelity social card component with verified badges and media slots.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/tweet-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-04",
+      "type": "registry:ui",
+      "title": "Floating Pill Sidebar",
+      "description": "Floating sidebar with pill tabs and pinned favorite items.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-04.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-08",
+      "type": "registry:ui",
+      "title": "Quick Actions Sidebar",
+      "description": "Sidebar with pinned action buttons and status indicators.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-08.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "login-02",
+      "type": "registry:ui",
+      "title": "Card Authentication Layout",
+      "description": "Centered card authentication layout with OAuth social providers and email magic link.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/login-02.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "word-rotate",
+      "type": "registry:ui",
+      "title": "Word Rotate",
+      "description": "A rotating text carousel that transitions smoothly between phrases.",
+      "categories": [
+        "Text & Typography"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/word-rotate.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-02",
+      "type": "registry:ui",
+      "title": "Project Workspaces Sidebar",
+      "description": "Sidebar with project switcher, user profile footer, and status badges.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-02.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-06",
+      "type": "registry:ui",
+      "title": "Grouped Rail Sidebar",
+      "description": "Multi-level grouped sidebar with collapsible sections.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-06.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-10",
+      "type": "registry:ui",
+      "title": "Dual Tier Workspace Sidebar",
+      "description": "Full-featured dual-tier workspace sidebar with secondary navigation.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-10.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "login-04",
+      "type": "registry:ui",
+      "title": "Testimonial Split Login",
+      "description": "Two-column authentication view with client testimonials and security badges.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/login-04.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aurora-background",
+      "type": "registry:ui",
+      "title": "Aurora Background",
+      "description": "Organic animated aurora borealis gradient backdrop with smooth color blending and invert styling.",
+      "categories": [
+        "Effects & Backgrounds"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/aurora-background.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs Navigation",
+      "description": "A set of layered sections of content displayed one at a time with smooth transitions.",
+      "categories": [
+        "Buttons & Controls"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "context-menu",
+      "type": "registry:ui",
+      "title": "Context Menu",
+      "description": "Displays an accessible action menu triggered by right-clicking elements.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/context-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "3d-card-effect",
+      "type": "registry:ui",
+      "title": "3D Perspective Card",
+      "description": "3D perspective tilt card that responds smoothly to mouse hover and cursor tracking with multi-layer depth offsets.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/3d-card-effect.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "model-selector",
+      "type": "registry:ui",
+      "title": "Model Selector Prompt",
+      "description": "AI model selector and thinking prompt bar with live provider ping (ms), reasoning depth controls, and multi-provider models.",
+      "categories": [
+        "AI & Agents"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "@phosphor-icons/react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/model-selector.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/ui/usage.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-05",
+      "type": "registry:ui",
+      "title": "Inset Canvas Sidebar",
+      "description": "Inset sidebar layout with breadcrumb header and content canvas.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-05.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar-09",
+      "type": "registry:ui",
+      "title": "Compact Icon Rail Sidebar",
+      "description": "Compact icon-only rail sidebar with flyout sub-menus.",
+      "categories": [
+        "Navigation & Layout"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sidebar-09.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "login-03",
+      "type": "registry:ui",
+      "title": "Minimalist Floating Auth",
+      "description": "Minimalist high-density login with floating labels and password visibility toggle.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/login-03.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:ui",
+      "title": "Alert Dialog Modal",
+      "description": "A modal dialog that interrupts the user with important content and expects confirmation.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/alert-dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "title": "Data Table Responsive",
+      "description": "A responsive, accessible data table component with headers, rows, and cell formatting.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:ui",
+      "title": "Hover Card",
+      "description": "For sighted users to preview rich content available behind a link on hover.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/hover-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "drawer",
+      "type": "registry:ui",
+      "title": "Mobile & Desktop Drawer",
+      "description": "A sliding drawer component for mobile and desktop overlays built on Vaul.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/drawer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card-hover-effect",
+      "type": "registry:ui",
+      "title": "Card Hover Effect",
+      "description": "Smooth glowing spotlight hover border tracking across a responsive grid of cards with Framer Motion layoutId.",
+      "categories": [
+        "Cards & Showcases"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/card-hover-effect.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sneaker-product-page-hero",
+      "type": "registry:ui",
+      "title": "Sneaker Product Page Hero",
+      "description": "Sneaker product page hero: a product-detail section for one shoe in several colourways, with a floating shoe and reflection, hold-to-zoom loupe, size, colour and stock picker, animated price and add-to-cart with a like burst. For ecommerce product pages.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sneaker-product-page-hero.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sonner",
+      "type": "registry:ui",
+      "title": "Sonner Toast Notifications",
+      "description": "An opinionated, beautifully animated toast component for React.",
+      "categories": [
+        "Feedback & Status"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/sonner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "login-01",
+      "type": "registry:ui",
+      "title": "Split Auth Showcase",
+      "description": "Modern split authentication screen with brand showcase, social login, and form validation.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/login-01.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "login-05",
+      "type": "registry:ui",
+      "title": "Glassmorphic Auth Panel",
+      "description": "Glassmorphic authentication panel with dark gradient backdrop and radial blur.",
+      "categories": [
+        "Modals & Overlays"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/login-05.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hand-drawn-doodle-footer-with-characters",
+      "type": "registry:ui",
+      "title": "Hand-Drawn Doodle Footer With Characters",
+      "description": "Hand-drawn doodle footer like the last page of a sketchbook: your brand name stamped in giant dry-brush ink with a crew of characters living on the letters (a yeti, a kid, a ghost, a pirate cat) and ink doodles drifting down. Link columns, tagline, two pill buttons and a bottom bar. Pure SVG,\nno dependencies.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/hand-drawn-doodle-footer-with-characters.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "fashion-poster-footer",
+      "type": "registry:ui",
+      "title": "Fashion Poster Footer",
+      "description": "Fashion poster footer laid out like a screen-printed print: a photocopied dancer before a red sun\nwith a wheel of her own echo arms fanning behind her, the wordmark in sandpapered red across\na black band, link columns, seal, founding year and barcode on paper. Swap in your own photo\nand brand.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/fashion-poster-footer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "thank-you-footer-with-fruit-stickers",
+      "type": "registry:ui",
+      "title": "Thank You Footer With Fruit Stickers",
+      "description": "Thank you footer for a portfolio or site: a big bold headline, a fat script word that writes\nitself in, and fruit stickers slapped around it. Two friendly lines, an email pill that copies the\naddress, socials and a back-to-top bar. Eight flat SVG fruits and a hand-built cursive\nalphabet, so your own words write in. No dependencies.",
+      "categories": [
+        "Hero & Sections"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/thank-you-footer-with-fruit-stickers.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}

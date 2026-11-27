@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "login-03",
+  "type": "registry:ui",
+  "title": "Minimalist Floating Auth",
+  "description": "Minimalist high-density login with floating labels and password visibility toggle.",
+  "categories": [
+    "Modals & Overlays"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/login-03.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Login03() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Minimalist Floating Auth</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

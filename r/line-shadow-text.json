@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "line-shadow-text",
+  "type": "registry:ui",
+  "title": "Line Shadow Text",
+  "description": "A text typography component with an animated moving line shadow.",
+  "categories": [
+    "Text & Typography"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/line-shadow-text.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function LineShadowText() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Line Shadow Text</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

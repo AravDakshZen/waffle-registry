@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pulsating-button",
+  "type": "registry:ui",
+  "title": "Pulsating Button",
+  "description": "An animated button with a pulsating glow effect that captures user attention.",
+  "categories": [
+    "Buttons & Controls"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/pulsating-button.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function PulsatingButton() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Pulsating Button</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

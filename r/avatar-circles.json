@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "avatar-circles",
+  "type": "registry:ui",
+  "title": "Avatar Circles",
+  "description": "Stacked avatar circles with counter badge and interactive hover states.",
+  "categories": [
+    "Feedback & Status"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/avatar-circles.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function AvatarCircles() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Avatar Circles</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

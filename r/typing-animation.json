@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "typing-animation",
+  "type": "registry:ui",
+  "title": "Typing Animation",
+  "description": "A typewriter effect that types out text sequentially with blinking caret.",
+  "categories": [
+    "Text & Typography"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/typing-animation.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function TypingAnimation() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Typing Animation</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

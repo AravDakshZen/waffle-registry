@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "features-02-nexvpn",
+  "type": "registry:ui",
+  "title": "Features 02 NexVPN",
+  "description": "A data protection features section that opens with an autoplaying video orb tucked behind an oversized heading, then two image-topped cards on fast connections and secure technology that take on a soft orange halo on hover. Built for VPN services, encryption tools, and cybersecurity SaaS products.",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/features-02-nexvpn.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport React from \"react\";\nimport { motion } from \"framer-motion\";\n\nexport default function Features02NexVPN({ className }: { className?: string }) {\n  return (\n    <>\n      <section className={\"relative bg-black py-[120px] px-6 md:px-20 overflow-hidden font-sans \" + (className || \"\")}>\n        <style>{\"\\n          .planet-orb {\\n            width: 100%;\\n            max-width: 600px;\\n            height: 360px;\\n            margin: -20px auto 0;\\n            position: relative;\\n          }\\n          @media (max-width: 767px) {\\n            .planet-orb {\\n              height: 220px;\\n            }\\n          }\\n        \"}</style>\n\n        {/* 1. SECTION HEADER */}\n        <div className=\"relative z-10 text-center mb-10 md:mb-16\">\n          <div className=\"planet-orb mb-4 flex items-center justify-center overflow-hidden\">\n            <video\n              src=\"https://cdn.jiro.build/NexVPN/NexVPN_Data%20Protection%20Video%20(2).mp4\"\n              autoPlay\n              loop\n              muted\n              playsInline\n              className=\"w-full h-full object-contain\"\n            />\n          </div>\n\n          <div className=\"text-[36px] sm:text-[44px] md:text-[64px] font-semibold text-white leading-tight tracking-tight mt-[-20px] sm:mt-[-40px] md:mt-[-60px] relative z-20\">\n            Data Protection\n          </div>\n          <div className=\"mt-4 text-[14px] md:text-[18px] text-white/50 max-w-[640px] mx-auto leading-[1.6] px-4\">\n            NexVPN uses modern encryption methods to protect and ensure the confidentiality of your data, without selling it, unlike other internet providers.\n          </div>\n        </div>\n\n        {/* 2. FEATURE CARDS */}\n        <div className=\"grid grid-cols-1 lg:grid-cols-2 gap-5 max-w-[1240px] mx-auto mt-10 md:mt-16\">\n\n          {/* CARD 1 — Fast Connection */}\n          <div className=\"bg-[#0C0400] border border-[#360F01] rounded-[20px] overflow-hidden relative w-full lg:w-[610px] min-h-[340px] md:h-[390px] shadow-sm hover:shadow-[0_12px_48px_rgba(255,80,0,0.15),0_0_0_1px_rgba(255,100,0,0.2)] transition-all duration-250 cursor-default group mx-auto flex flex-col\">\n            {/* Visual Area */}\n            <div className=\"h-[200px] md:h-[240px] relative overflow-hidden\">\n              <img\n                src=\"https://cdn.jiro.build/NexVPN/data%201.png\"\n                alt=\"Fast Connection\"\n                className=\"w-full h-full object-cover\"\n              />\n            </div>\n\n            {/* Text Area */}\n            <div className=\"p-5 md:p-7 px-6 md:px-8 text-center pt-2 mt-auto pb-6 md:pb-10\">\n              <h3 className=\"text-[18px] md:text-[24px] font-normal text-white/85 leading-[1.3]\">\n                Our VPN connects in seconds, providing you with fast and reliable internet access.\n              </h3>\n            </div>\n          </div>\n\n          {/* CARD 2 — Secure Technology */}\n          <div className=\"bg-[#0C0400] border border-[#360F01] rounded-[20px] overflow-hidden relative w-full lg:w-[610px] min-h-[340px] md:h-[390px] shadow-sm hover:shadow-[0_12px_48px_rgba(255,80,0,0.15),0_0_0_1px_rgba(255,100,0,0.2)] transition-all duration-250 cursor-default group mx-auto flex flex-col\">\n            {/* Visual Area */}\n            <div className=\"h-[200px] md:h-[240px] relative overflow-hidden\">\n              <img\n                src=\"https://cdn.jiro.build/NexVPN/data%202.png\"\n                alt=\"Secure Technology\"\n                className=\"w-full h-full object-cover\"\n              />\n            </div>\n\n            {/* Text Area */}\n            <div className=\"p-5 md:p-7 px-6 md:px-8 text-center pt-2 mt-auto pb-6 md:pb-10\">\n              <h3 className=\"text-[18px] md:text-[24px] font-normal text-white/85 leading-[1.3]\">\n                NexVPN proprietary technology helps maintain secure and stable connections in all countries.\n              </h3>\n            </div>\n          </div>\n\n        </div>\n      </section>\n    </>\n  );\n}\n"
+    }
+  ]
+}

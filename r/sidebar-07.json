@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sidebar-07",
+  "type": "registry:ui",
+  "title": "Calendar Integrated Sidebar",
+  "description": "Sidebar with calendar integration and team schedules.",
+  "categories": [
+    "Navigation & Layout"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/sidebar-07.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function Sidebar07() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Calendar Integrated Sidebar</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

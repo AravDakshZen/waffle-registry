@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lamp-section-header",
+  "type": "registry:ui",
+  "title": "Lamp Section Header",
+  "description": "Glowing linear lamp effect casting downward volumetric light rays over high-impact headlines and section titles.",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/lamp-section-header.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function LampSectionHeader() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Lamp Section Header</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

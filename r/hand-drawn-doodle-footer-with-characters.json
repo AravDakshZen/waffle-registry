@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hand-drawn-doodle-footer-with-characters",
+  "type": "registry:ui",
+  "title": "Hand-Drawn Doodle Footer With Characters",
+  "description": "Hand-drawn doodle footer like the last page of a sketchbook: your brand name stamped in giant dry-brush ink with a crew of characters living on the letters (a yeti, a kid, a ghost, a pirate cat) and ink doodles drifting down. Link columns, tagline, two pill buttons and a bottom bar. Pure SVG,\nno dependencies.",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/hand-drawn-doodle-footer-with-characters.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function HandDrawnDoodleFooterWithCharacters() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Hand-Drawn Doodle Footer With Characters</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

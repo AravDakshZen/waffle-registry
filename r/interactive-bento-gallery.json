@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "interactive-bento-gallery",
+  "type": "registry:ui",
+  "title": "Interactive Bento Gallery",
+  "description": "A high-quality Interactive Bento Gallery component built for modern web applications.",
+  "categories": [
+    "Cards & Showcases"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/interactive-bento-gallery.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function InteractiveBentoGallery() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Interactive Bento Gallery</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

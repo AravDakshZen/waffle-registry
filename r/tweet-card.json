@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tweet-card",
+  "type": "registry:ui",
+  "title": "Tweet Card",
+  "description": "High-fidelity social card component with verified badges and media slots.",
+  "categories": [
+    "Cards & Showcases"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/tweet-card.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function TweetCard() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Tweet Card</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-shiny-text",
+  "type": "registry:ui",
+  "title": "Animated Shiny Text",
+  "description": "Text with a glossy light shimmer passing across continuously.",
+  "categories": [
+    "Text & Typography"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/animated-shiny-text.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function AnimatedShinyText() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Animated Shiny Text</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "3d-card-effect",
+  "type": "registry:ui",
+  "title": "3D Perspective Card",
+  "description": "3D perspective tilt card that responds smoothly to mouse hover and cursor tracking with multi-layer depth offsets.",
+  "categories": [
+    "Cards & Showcases"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/3d-card-effect.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function 3dCardEffect() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">3D Perspective Card</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

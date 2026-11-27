@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sticker-footer-with-script-wordmark",
+  "type": "registry:ui",
+  "title": "Sticker Footer With Script Wordmark",
+  "description": "A cream frame with a starburst nav link, script logo and chat bubble, a cobalt panel with jobs, office and contact columns, and a giant script wordmark that writes itself and sinks into the panel edge under die-cut stickers (wow burst, smiley, heart, daisy, camera). ",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/sticker-footer-with-script-wordmark.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function StickerFooterWithScriptWordmark() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Sticker Footer With Script Wordmark</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

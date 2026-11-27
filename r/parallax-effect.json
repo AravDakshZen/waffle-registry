@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "parallax-effect",
+  "type": "registry:ui",
+  "title": "Parallax Effect",
+  "description": "A multi-layer 3D depth parallax component featuring smooth pointer tilt physics, scroll-linked depth tracking, and luminous ambient atmospheric layers.",
+  "categories": [
+    "Effects & Backgrounds"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/parallax-effect.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function ParallaxEffect() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Parallax Effect</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

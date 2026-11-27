@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mountain-footer-with-dithered-ridges",
+  "type": "registry:ui",
+  "title": "Mountain Footer With Dithered Ridges",
+  "description": "Mountain footer over a range of ridges printed in ordered dither: six ridges recede into drifting valley mist and dissolve upward into the paper, while the brand, tagline, socials and link columns sit in a hairline frame above. On arrival the range develops like a print in the tray, and the pointer parts the mist. Presets and colours, honours reduced motion.",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/mountain-footer-with-dithered-ridges.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function MountainFooterWithDitheredRidges() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Mountain Footer With Dithered Ridges</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

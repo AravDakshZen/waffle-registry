@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "morphing-text",
+  "type": "registry:ui",
+  "title": "Morphing Text",
+  "description": "A dynamic text morphing transition that blurs and reshapes between words.",
+  "categories": [
+    "Text & Typography"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/morphing-text.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function MorphingText() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Morphing Text</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "fashion-poster-footer",
+  "type": "registry:ui",
+  "title": "Fashion Poster Footer",
+  "description": "Fashion poster footer laid out like a screen-printed print: a photocopied dancer before a red sun\nwith a wheel of her own echo arms fanning behind her, the wordmark in sandpapered red across\na black band, link columns, seal, founding year and barcode on paper. Swap in your own photo\nand brand.",
+  "categories": [
+    "Hero & Sections"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/fashion-poster-footer.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function FashionPosterFooter() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Fashion Poster Footer</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

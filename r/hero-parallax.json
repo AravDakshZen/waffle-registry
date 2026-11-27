@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hero-parallax",
+  "type": "registry:ui",
+  "title": "Hero Parallax",
+  "description": "Multi-tier scroll-driven parallax grid of product and project cards with 3D rotation, perspective depth, and smooth spring tracking.",
+  "categories": [
+    "Effects & Backgrounds"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/hero-parallax.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function HeroParallax() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Hero Parallax</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

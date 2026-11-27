@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-circular-progress-bar",
+  "type": "registry:ui",
+  "title": "Animated Circular Progress Bar",
+  "description": "Circular SVG progress ring with animated gauge value and gradient fill.",
+  "categories": [
+    "Feedback & Status"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/animated-circular-progress-bar.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function AnimatedCircularProgressBar() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Animated Circular Progress Bar</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

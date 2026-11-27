@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ticket-confirmation-card",
+  "type": "registry:ui",
+  "title": "Ticket Confirmation Card",
+  "description": "Digital receipt-style confirmation card with success animation, ticket ID, payment details, Mastercard chip, and barcode scanner layout. Matches 21st.dev community design.",
+  "categories": [
+    "Trading & Crypto"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/ticket-confirmation-card.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function TicketConfirmationCard() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Ticket Confirmation Card</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

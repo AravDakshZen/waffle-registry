@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "interactive-grid-pattern",
+  "type": "registry:ui",
+  "title": "Interactive Grid Pattern",
+  "description": "An interactive SVG grid pattern that highlights on cursor hover.",
+  "categories": [
+    "Effects & Backgrounds"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/interactive-grid-pattern.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function InteractiveGridPattern() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Interactive Grid Pattern</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}

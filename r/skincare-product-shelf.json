@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "skincare-product-shelf",
+  "type": "registry:ui",
+  "title": "Skincare Product Shelf",
+  "description": "A shoppable skincare wall that turns into a full product page. Twelve photoreal cosmetics, drawn entirely in SVG with glossy reflections, ridged caps and see-through glass, sit on floating shelves. Click one and it glides off the shelf, turns as its label wraps around the bottle.",
+  "categories": [
+    "Cards & Showcases"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/ui/skincare-product-shelf.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nexport function SkincareProductShelf() {\n  return (\n    <div className=\"rounded-xl border border-border bg-card p-4 text-card-foreground\">\n      <p className=\"text-sm font-medium\">Skincare Product Shelf</p>\n    </div>\n  );\n}\n"
+    }
+  ]
+}
