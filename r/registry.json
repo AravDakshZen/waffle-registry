@@ -3099,28 +3099,6 @@
       ]
     },
     {
-      "name": "copy-button",
-      "type": "registry:ui",
-      "title": "Copy button",
-      "description": "Add the \"Copy button\" animated component to my project.",
-      "categories": [
-        "Buttons & Controls"
-      ],
-      "dependencies": [
-        "clsx",
-        "lucide-react",
-        "motion",
-        "tailwind-merge"
-      ],
-      "registryDependencies": [],
-      "files": [
-        {
-          "path": "components/ui/waffle/copy-button.html",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
       "name": "like-burst",
       "type": "registry:ui",
       "title": "Like burst",
@@ -3336,28 +3314,6 @@
       "files": [
         {
           "path": "components/ui/waffle/toggle-switch.html",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
-      "name": "star-rating",
-      "type": "registry:ui",
-      "title": "Star rating",
-      "description": "<!-- Waffle UI Motion Component -->",
-      "categories": [
-        "Buttons & Controls"
-      ],
-      "dependencies": [
-        "clsx",
-        "lucide-react",
-        "motion",
-        "tailwind-merge"
-      ],
-      "registryDependencies": [],
-      "files": [
-        {
-          "path": "components/ui/waffle/star-rating.html",
           "type": "registry:ui"
         }
       ]
@@ -5858,26 +5814,6 @@
       ]
     },
     {
-      "name": "confetti",
-      "type": "registry:ui",
-      "title": "Confetti Cannon",
-      "description": "Full canvas celebratory confetti burst with custom velocity and particle angles.",
-      "categories": [
-        "Effects & Backgrounds"
-      ],
-      "dependencies": [
-        "lucide-react",
-        "framer-motion"
-      ],
-      "registryDependencies": [],
-      "files": [
-        {
-          "path": "components/ui/confetti.tsx",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
       "name": "line-shadow-text",
       "type": "registry:ui",
       "title": "Line Shadow Text",
@@ -7159,6 +7095,659 @@
       "files": [
         {
           "path": "components/ui/thank-you-footer-with-fruit-stickers.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "like-button",
+      "type": "registry:ui",
+      "title": "Like Button",
+      "description": "A heart toggle that pops, throws a ring of sparks and rolls its count up when liked, and drains back quietly when unliked.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/like-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/digit-swap.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bookmark-button",
+      "type": "registry:ui",
+      "title": "Bookmark Button",
+      "description": "A save toggle that drops a filled ribbon into the bookmark from above, cuts a check into it and morphs the label to Saved.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/bookmark-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "upvote-button",
+      "type": "registry:ui",
+      "title": "Upvote Button",
+      "description": "A vote toggle that fills with colour from the bottom as the arrow shoots out the top, a +1 floats away and the count rolls up.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/upvote-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/digit-swap.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:ui",
+      "title": "Copy Button",
+      "description": "Copies text and confirms it: the pill tints, the icon blurs into a check that draws its stroke, and Copy morphs letter by letter into Copied.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/copy-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "text-morph",
+      "type": "registry:ui",
+      "title": "Text Morph",
+      "description": "Text that morphs between strings: shared letters glide into place while new ones spring up one by one and old ones drop away. For button states.",
+      "categories": [
+        "Micro Interactions",
+        "Feedback"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "follow-button",
+      "type": "registry:ui",
+      "title": "Follow Button",
+      "description": "Follow in three beats: the pill closes into a circle with a spinner, a check draws itself in, then it opens into Following.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/follow-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "star-rating",
+      "type": "registry:ui",
+      "title": "Star Rating",
+      "description": "A star rating where a new score waves down the row: stars hop and fill in turn, the chosen one pops with sparks, and lowering it drains back.",
+      "categories": [
+        "Micro Interactions",
+        "Select"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/star-rating.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "add-to-cart",
+      "type": "registry:ui",
+      "title": "Add to Cart",
+      "description": "An add to cart button that morphs into a quantity stepper: the pill resizes, minus and plus open out from the centre, and the count rolls.",
+      "categories": [
+        "Micro Interactions",
+        "Select"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/add-to-cart.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/digit-swap.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "delete-button",
+      "type": "registry:ui",
+      "title": "Delete Button",
+      "description": "A bin button that opens into a cross and a tick to confirm, then a spinner while it deletes, then a drawn check with Deleted.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/delete-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "download-button",
+      "type": "registry:ui",
+      "title": "Download Button",
+      "description": "A download where the whole button is the progress bar: colour sweeps across with drifting stripes, the label turns white as the fill passes, then it folds into a round check badge.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/download-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "send-button",
+      "type": "registry:ui",
+      "title": "Send Button",
+      "description": "A send you can watch go: the paper plane winds up and takes off with a contrail, dots bounce while it sends, a check pops in, and the plane loops back.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/send-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "refresh-button",
+      "type": "registry:ui",
+      "title": "Refresh Button",
+      "description": "Arrows that wind back, spin up into a breathing spinner arc, then coast to land upright and hand over to a check as Refresh morphs to Updated.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/refresh-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "message-status",
+      "type": "registry:ui",
+      "title": "Message Status",
+      "description": "Delivery badges for chat: a progress ring closes into a check badge, a second badge slides out from behind it, and both fill blue when read.",
+      "categories": [
+        "Micro Interactions",
+        "Feedback"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/message-status.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "notification-bell",
+      "type": "registry:ui",
+      "title": "Notification Bell",
+      "description": "A bell that swings from its top with ring waves and a lagging clapper; the badge pops from its shoulder, bumps on each new count, and tucks back in when read.",
+      "categories": [
+        "Micro Interactions",
+        "Feedback"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/notification-bell.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/digit-swap.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "reaction-picker",
+      "type": "registry:ui",
+      "title": "Reaction Picker",
+      "description": "A reaction button whose tray grows out of it in colour; the one you pick arcs onto the button, which catches it with a burst as the count rolls.",
+      "categories": [
+        "Micro Interactions",
+        "Select"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/reaction-picker.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/digit-swap.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "share-button",
+      "type": "registry:ui",
+      "title": "Share Button",
+      "description": "A round share button that fans its actions out on an arc, names each on hover, and turns the chosen one into a check. You decide what each action does.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/share-button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "mute-toggle",
+      "type": "registry:ui",
+      "title": "Mute Toggle",
+      "description": "A speaker that recoils as its waves fold back in and a slash cuts through it, then pumps the waves back out with a ripple on unmute.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/mute-toggle.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lock-toggle",
+      "type": "registry:ui",
+      "title": "Lock Toggle",
+      "description": "A padlock whose shackle drops home with a knock as the body fills solid and the key turns, then pops up and swings open on unlock.",
+      "categories": [
+        "Micro Interactions",
+        "Tap"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/lock-toggle.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/text-morph.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "poll-vote",
+      "type": "registry:ui",
+      "title": "Poll Vote",
+      "description": "A one-tap poll: your ring fills with a check, your bar leads a wave of bars to their shares, and the percentages and vote total count up.",
+      "categories": [
+        "Micro Interactions",
+        "Select"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/poll-vote.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "status-icon",
+      "type": "registry:ui",
+      "title": "Status Icon",
+      "description": "One status icon that morphs instead of swapping: a breathing arc spins while syncing, then sweeps on to close the ring, which fills green, amber or red as a white check, exclamation or cross draws in.",
+      "categories": [
+        "Micro Interactions",
+        "Feedback"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/status-icon.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/previews/micro-interactions/autoplay.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/action-swap-roll.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/action-swap.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "confetti",
+      "type": "registry:ui",
+      "title": "Confetti",
+      "description": "Confetti for success moments, called like a toast: confetti() from any handler throws a burst from a button or a point, on one canvas that exists only while pieces fall.",
+      "categories": [
+        "Micro Interactions",
+        "Feedback"
+      ],
+      "dependencies": [
+        "clsx",
+        "lucide-react",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/confetti.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/button/index.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/button/base.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/button/magnetic.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/button/metallic.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/button/stateful.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/magnetic.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "click-burst",
+      "type": "registry:ui",
+      "title": "Click Burst",
+      "description": "Wrap any clickable element and each click throws a small burst of stars and dots from the point you click: a moment of delight on a check, a like or a save.",
+      "categories": [
+        "Micro Interactions",
+        "Feedback"
+      ],
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "components/motion/click-burst.tsx",
           "type": "registry:ui"
         }
       ]
