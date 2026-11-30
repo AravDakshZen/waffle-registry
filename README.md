@@ -1,4 +1,4 @@
-﻿# waffle ui registry
+# waffle ui registry
 
 <p>
   <a href="https://waffleui.tech"><img src="https://img.shields.io/badge/Website-waffleui.tech-000000?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
