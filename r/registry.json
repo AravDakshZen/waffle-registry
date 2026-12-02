@@ -7751,6 +7751,622 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "aura-button",
+      "type": "registry:ui",
+      "title": "Aura Clash Button",
+      "description": "A button that hits like a finishing blow. Hold it and pressure rings close in and it crackles; let go and the frame goes black and white for two frames, a ki flare blows out behind it, debris cubes fly and ドゴォン! lands. Defines <aura-button>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-button/button.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-slider",
+      "type": "registry:ui",
+      "title": "Aura Clash Slider",
+      "description": "A range slider drawn as two energy beams pushing against each other. At 50 they deadlock; drag either way and one side overpowers the other until, at 0 or 100, the losing beam breaks. Defines <aura-slider>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-slider/slider.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-meter",
+      "type": "registry:ui",
+      "title": "Aura Clash Progress",
+      "description": "A progress bar that powers up in three levels. Each third it crosses flares up: LV.1, LV.2 with ground cracks and ribbons, LV.3 MAX with a full overdrive aura, a lightning storm and shockwaves. Defines <aura-meter>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-meter/meter.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-checkbox",
+      "type": "registry:ui",
+      "title": "Aura Clash Checkboxes",
+      "description": "A list of three checkboxes that fight back. The first check is a perfect parry, the second shatters a hexagonal guard into crystal shards, and the third clears the chain with an ALL CLEAR banner. Defines <aura-checkbox>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-checkbox/checkbox.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-toggle",
+      "type": "registry:ui",
+      "title": "Aura Clash Toggle",
+      "description": "A switch that flash-steps. Turning it on leaves five afterimages and speed blades behind the knob, then a sonic boom, then it locks into overdrive with a ring orbiting it. Turning it off snuffs it out in smoke. Defines <aura-toggle>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-toggle/toggle.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-tabs",
+      "type": "registry:ui",
+      "title": "Aura Clash Tabs",
+      "description": "Three tabs where switching throws a curved energy slash from the old tab to the new one, and the tab you land on burns with a stance-coloured aura: flame, volt or void. Defines <aura-tabs>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-tabs/tabs.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-input",
+      "type": "registry:ui",
+      "title": "Aura Clash Text input",
+      "description": "A text field that charges up while you type. Focus lights a golden ki aura and lifts pebbles around it, every key throws sparks from the caret and counts a combo, and Enter lands a finisher. Defines <aura-input>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-input/input.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-radio",
+      "type": "registry:ui",
+      "title": "Aura Clash Radio group",
+      "description": "Three options, Flame, Volt and Gale. Picking one fires twin homing ki bolts that spiral into its dot and burst into a hit-spark dome in that element's colour. Defines <aura-radio>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-radio/radio.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-hold",
+      "type": "registry:ui",
+      "title": "Aura Clash Hold to confirm",
+      "description": "A button you hold to confirm something you cannot undo. A violet vortex and a rune seal draw themselves as you hold, gravity implodes toward the middle, and at 100% it detonates into a crater with DONE / 完了!. Let go early and it drains away. Defines <aura-hold>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-hold/hold.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-toast",
+      "type": "registry:ui",
+      "title": "Aura Clash Notification",
+      "description": "A notification that interrupts like a super move: the area dims, a slanted eye-glint cut-in strip slams across, and the message lands with a live fire border. Closing it slices it cleanly in half. Defines <aura-toast>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-toast/toast.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-dropzone",
+      "type": "registry:ui",
+      "title": "Aura Clash File dropzone",
+      "description": "A drop target that forges whatever you drop. Drag a file over it and pentagon glyphs light up around it in ink flames; drop it and five lasers lock on, an energy pillar fires, and the file comes back as a verified crystal. Defines <aura-dropzone>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-dropzone/dropzone.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-copy",
+      "type": "registry:ui",
+      "title": "Aura Clash Copy button",
+      "description": "A code line with a copy button. Hover the button and lightning grounds into a ring under the bar; click and a Z-shaped lightning cleave cuts across it, the text goes to the clipboard and the button glows COPIED. Defines <aura-copy>. One ES module, no dependencies.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-copy/copy.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-all",
+      "type": "registry:ui",
+      "title": "Aura Clash UI (all twelve)",
+      "description": "Every Aura Clash control in one ES module.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-all/aura-clash.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aura-sounds",
+      "type": "registry:ui",
+      "title": "Aura Clash sounds",
+      "description": "The 30 sampled sound effects (about 9 MB of WAV). Without them the controls synthesize their sounds.",
+      "categories": [
+        "Micro Interactions",
+        "Aura Clash"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/aura-sounds/aura-storm.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/beam-break-alt.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/beam-break.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/beam-deadlock.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/beam-push.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/beam-sweep.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/bolt-1.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/bolt-2.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/bolt-3.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/charge-rise.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/drop-hover.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/drop-impact.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/drop-verify.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/flash-step.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/lv1-ignite-alt.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/lv1-ignite.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/lv2-overclock.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/lv3-max-alt.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/lv3-max.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/parry-chain.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/parry-clang.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/parry-crush.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/seal-awake.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/seal-detonate.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/seal-embers.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/seal-implode.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/toggle-boom.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/toggle-flashstep.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/toggle-lock.wav",
+          "type": "registry:ui"
+        },
+        {
+          "path": "components/motion/aura-sounds/toggle-off.wav",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-button",
+      "type": "registry:ui",
+      "title": "Sakuga Button",
+      "description": "A button that reacts like an anime impact frame: it squashes when pressed, inverts for one frame on release, and a burst goes off behind it with clouds and ドン!. A secondary variant is quieter. One file, no dependencies, defines <sakuga-button>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-button/button.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-toggle",
+      "type": "registry:ui",
+      "title": "Sakuga Toggle",
+      "description": "A switch whose flip is 43 painted frames: the knob smears across, slams into the end, throws up a splash, and the track floods and settles. The frames are inside the file (about 500 KB). One file, no dependencies, defines <sakuga-toggle>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-toggle/toggle.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-slider",
+      "type": "registry:ui",
+      "title": "Sakuga Slider",
+      "description": "A range slider whose thumb stretches and lags on a spring, with cumulus rolling up behind a fast drag and a crescent thrown ahead on release. One file, no dependencies, defines <sakuga-slider>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-slider/slider.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-checkbox",
+      "type": "registry:ui",
+      "title": "Sakuga Checkbox",
+      "description": "A checkbox that slashes: crescents swing round the box, crystals fly, the tick draws itself, and ズザッ lands in dotted letters. One file, no dependencies, defines <sakuga-checkbox>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-checkbox/checkbox.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-radio",
+      "type": "registry:ui",
+      "title": "Sakuga Radio",
+      "description": "A radio group whose picked dot springs in with a fan of wedges, two puffs and a hollow ポン. One file, no dependencies, defines <sakuga-radio>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-radio/radio.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-input",
+      "type": "registry:ui",
+      "title": "Sakuga Input",
+      "description": "A text field that kicks up a puff of dust from the caret on every key. One file, no dependencies, defines <sakuga-input>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-input/input.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-tabs",
+      "type": "registry:ui",
+      "title": "Sakuga Tabs",
+      "description": "Tabs where the raised tab slides to the one you pick, stretching, and lands with wedges and a puff. One file, no dependencies, defines <sakuga-tabs>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-tabs/tabs.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-progress",
+      "type": "registry:ui",
+      "title": "Sakuga Progress",
+      "description": "A loading bar with a storm cloud riding its leading edge, pebbles lifting off the ground and ゴゴゴゴ; at the end a burst, ドン! and a check. One file, no dependencies, defines <sakuga-progress>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-progress/progress.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-rating",
+      "type": "registry:ui",
+      "title": "Sakuga Rating",
+      "description": "Five stars that pop in one after another, with wedges and a hollow ポン on the last; five gets a burst. One file, no dependencies, defines <sakuga-rating>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-rating/rating.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-toast",
+      "type": "registry:ui",
+      "title": "Sakuga Toast",
+      "description": "A notification that streaks in as a smear, lands in dust with ズザッ, wobbles and leaves by shrinking. One file, no dependencies, defines <sakuga-toast>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-toast/toast.js",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sakuga-tooltip",
+      "type": "registry:ui",
+      "title": "Sakuga Tooltip",
+      "description": "A help button whose hint springs out like a speech bubble, with puffs and a hollow カチッ. One file, no dependencies, defines <sakuga-tooltip>.",
+      "categories": [
+        "Micro Interactions",
+        "Sakuga VFX"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/motion/sakuga-tooltip/tooltip.js",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
